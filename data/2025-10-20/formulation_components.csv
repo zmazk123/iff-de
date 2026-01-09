@@ -1,0 +1,41 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-1556,RM-VAN-02,Vanillin,Vanilla aldehyde,15.14
+BATCH-1556,RM-MEN-05,Menthol,Mint cooling,8.83
+BATCH-1556,RM-MAP-04,Maple Lactone,Maple note,16.51
+BATCH-1556,RM-ETH-03,Ethyl Butyrate,Fruity ester,15.14
+BATCH-1556,RM-MSG-06,MSG,Savory enhancer,9.87
+BATCH-1557,RM-MAP-04,Maple Lactone,Maple note,11.91
+BATCH-1557,RM-LIM-01,Limonene,Citrus terpene,8.25
+BATCH-1557,RM-ETH-03,Ethyl Butyrate,Fruity ester,1.01
+BATCH-1557,RM-VAN-02,Vanillin,Vanilla aldehyde,21.16
+BATCH-1557,RM-MSG-06,MSG,Savory enhancer,15.47
+BATCH-1558,RM-CAR-07,Caramel Furanone,Caramel note,15.8
+BATCH-1558,RM-LIM-01,Limonene,Citrus terpene,23.6
+BATCH-1558,RM-MAP-04,Maple Lactone,Maple note,9.59
+BATCH-1558,RM-ANA-08,Anethole,Spice note,24.25
+BATCH-1558,RM-MEN-05,Menthol,Mint cooling,2.09
+BATCH-1559,RM-VAN-02,Vanillin,Vanilla aldehyde,18.07
+BATCH-1559,RM-ETH-03,Ethyl Butyrate,Fruity ester,22.09
+BATCH-1559,RM-CAR-07,Caramel Furanone,Caramel note,15.73
+BATCH-1559,RM-MAP-04,Maple Lactone,Maple note,17.11
+BATCH-1559,RM-MEN-05,Menthol,Mint cooling,8.35
+BATCH-1560,RM-ANA-08,Anethole,Spice note,6.31
+BATCH-1560,RM-LIM-01,Limonene,Citrus terpene,15.12
+BATCH-1560,RM-MAP-04,Maple Lactone,Maple note,4.04
+BATCH-1560,RM-MSG-06,MSG,Savory enhancer,7.82
+BATCH-1561,RM-ETH-03,Ethyl Butyrate,Fruity ester,16.2
+BATCH-1561,RM-VAN-02,Vanillin,Vanilla aldehyde,24.2
+BATCH-1561,RM-ANA-08,Anethole,Spice note,17.81
+BATCH-1561,RM-MAP-04,Maple Lactone,Maple note,16.45
+BATCH-1561,RM-MSG-06,MSG,Savory enhancer,23.82
+BATCH-1562,RM-MSG-06,MSG,Savory enhancer,5.35
+BATCH-1562,RM-ETH-03,Ethyl Butyrate,Fruity ester,18.98
+BATCH-1562,RM-MAP-04,Maple Lactone,Maple note,20.53
+BATCH-1563,RM-MSG-06,MSG,Savory enhancer,3.06
+BATCH-1563,RM-ETH-03,Ethyl Butyrate,Fruity ester,23.71
+BATCH-1563,RM-LIM-01,Limonene,Citrus terpene,6.09
+BATCH-1564,RM-MAP-04,Maple Lactone,Maple note,20.25
+BATCH-1564,RM-MEN-05,Menthol,Mint cooling,5.91
+BATCH-1564,RM-MSG-06,MSG,Savory enhancer,17.92
+BATCH-1564,RM-ANA-08,Anethole,Spice note,3.68
+BATCH-1564,RM-VAN-02,Vanillin,Vanilla aldehyde,5.81

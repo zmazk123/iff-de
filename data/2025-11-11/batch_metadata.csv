@@ -1,0 +1,14 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1826,2025-11-11,Mint Chill,Confectionery,Mint,Plant-A,CoolMint,42.55,50.24,1.48,5.33,94.31
+BATCH-1827,2025-11-11,Tropical Twist,Beverage,Tropical,Plant-A,EsterLabs,21.39,55.93,0.92,6.04,91.04
+BATCH-1828,2025-11-11,Vanilla Velvet,Dairy,Vanilla,Plant-A,NorthMaple,39.97,46.28,1.01,5.26,86.65
+BATCH-1829,2025-11-11,Umami Boost,Savory,Umami,Plant-A,VanillaWorks,34.37,90.28,0.51,3.15,87.04
+BATCH-1830,2025-11-11,Tropical Twist,Beverage,Tropical,Plant-B,SavoryCo,37.91,102.56,0.92,3.77,90.23
+BATCH-1831,2025-11-11,Berry Pop,Confectionery,Berry,Plant-A,NorthMaple,38.39,106.72,1.33,3.71,85.03
+BATCH-1832,2025-11-11,Caramel Bliss,Bakery,Caramel,Plant-B,CoolMint,42.6,79.04,0.89,5.76,89.96
+BATCH-1833,2025-11-11,Caramel Bliss,Bakery,Caramel,Plant-A,VanillaWorks,30.52,89.54,1.28,3.21,93.21
+BATCH-1834,2025-11-11,Tropical Twist,Beverage,Tropical,Plant-B,CitraChem,26.07,33.71,1.64,7.23,97.84
+BATCH-1835,2025-11-11,Smoky Maple,Savory,Maple,Plant-A,NorthMaple,31.46,29.03,1.09,7.15,94.17
+BATCH-1836,2025-11-11,Vanilla Velvet,Dairy,Vanilla,Pilot-Lab,SweetBakery,29.07,68.92,1.06,5.57,95.53
+BATCH-1837,2025-11-11,Mint Chill,Confectionery,Mint,Pilot-Lab,SpiceRoute,10.24,22.43,0.55,6.19,92.51
+BATCH-1838,2025-11-11,Tropical Twist,Beverage,Tropical,Plant-B,EsterLabs,32.22,109.77,0.51,5.26,97.92

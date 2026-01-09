@@ -1,0 +1,40 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-1402,RM-VAN-02,Vanillin,Vanilla aldehyde,10.19
+BATCH-1402,RM-ETH-03,Ethyl Butyrate,Fruity ester,12.08
+BATCH-1402,RM-MSG-06,MSG,Savory enhancer,23.46
+BATCH-1403,RM-MSG-06,MSG,Savory enhancer,9.89
+BATCH-1403,RM-VAN-02,Vanillin,Vanilla aldehyde,18.59
+BATCH-1403,RM-MAP-04,Maple Lactone,Maple note,15.91
+BATCH-1404,RM-LIM-01,Limonene,Citrus terpene,12.91
+BATCH-1404,RM-ETH-03,Ethyl Butyrate,Fruity ester,17.07
+BATCH-1404,RM-MAP-04,Maple Lactone,Maple note,5.78
+BATCH-1404,RM-CAR-07,Caramel Furanone,Caramel note,10.79
+BATCH-1405,RM-MSG-06,MSG,Savory enhancer,17.42
+BATCH-1405,RM-ANA-08,Anethole,Spice note,14.9
+BATCH-1405,RM-ETH-03,Ethyl Butyrate,Fruity ester,22.98
+BATCH-1405,RM-MAP-04,Maple Lactone,Maple note,19.32
+BATCH-1406,RM-MSG-06,MSG,Savory enhancer,6.16
+BATCH-1406,RM-CAR-07,Caramel Furanone,Caramel note,16.02
+BATCH-1406,RM-ANA-08,Anethole,Spice note,15.54
+BATCH-1406,RM-MEN-05,Menthol,Mint cooling,5.12
+BATCH-1407,RM-ETH-03,Ethyl Butyrate,Fruity ester,18.78
+BATCH-1407,RM-LIM-01,Limonene,Citrus terpene,11.11
+BATCH-1407,RM-MEN-05,Menthol,Mint cooling,21.85
+BATCH-1407,RM-MAP-04,Maple Lactone,Maple note,8.52
+BATCH-1408,RM-ETH-03,Ethyl Butyrate,Fruity ester,7.2
+BATCH-1408,RM-MAP-04,Maple Lactone,Maple note,14.48
+BATCH-1408,RM-MEN-05,Menthol,Mint cooling,7.12
+BATCH-1408,RM-ANA-08,Anethole,Spice note,21.29
+BATCH-1409,RM-VAN-02,Vanillin,Vanilla aldehyde,21.93
+BATCH-1409,RM-ETH-03,Ethyl Butyrate,Fruity ester,10.31
+BATCH-1409,RM-MSG-06,MSG,Savory enhancer,2.71
+BATCH-1409,RM-ANA-08,Anethole,Spice note,20.85
+BATCH-1409,RM-MAP-04,Maple Lactone,Maple note,6.22
+BATCH-1410,RM-CAR-07,Caramel Furanone,Caramel note,16.33
+BATCH-1410,RM-LIM-01,Limonene,Citrus terpene,3.1
+BATCH-1410,RM-MEN-05,Menthol,Mint cooling,19.74
+BATCH-1410,RM-ANA-08,Anethole,Spice note,5.18
+BATCH-1410,RM-MSG-06,MSG,Savory enhancer,15.69
+BATCH-1411,RM-MSG-06,MSG,Savory enhancer,14.48
+BATCH-1411,RM-MAP-04,Maple Lactone,Maple note,19.45
+BATCH-1411,RM-VAN-02,Vanillin,Vanilla aldehyde,13.05

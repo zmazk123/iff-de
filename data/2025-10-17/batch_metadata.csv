@@ -1,0 +1,10 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1526,2025-10-17,Caramel Bliss,Bakery,Caramel,Pilot-Lab,SpiceRoute,22.87,110.84,1.35,3.12,90.89
+BATCH-1527,2025-10-17,Mint Chill,Confectionery,Mint,Pilot-Lab,VanillaWorks,20.81,99.78,0.97,7.2,93.31
+BATCH-1528,2025-10-17,Tropical Twist,Beverage,Tropical,Plant-A,VanillaWorks,26.77,94.91,0.57,5.13,92.05
+BATCH-1529,2025-10-17,Vanilla Velvet,Dairy,Vanilla,Plant-A,SpiceRoute,14.58,96.59,0.1,6.82,95.05
+BATCH-1530,2025-10-17,Mint Chill,Confectionery,Mint,Plant-B,EsterLabs,38.35,113.09,0.42,5.32,94.49
+BATCH-1531,2025-10-17,Smoky Maple,Savory,Maple,Pilot-Lab,SpiceRoute,47.26,94.69,1.28,7.35,94.1
+BATCH-1532,2025-10-17,Smoky Maple,Savory,Maple,Plant-B,SavoryCo,44.51,79.04,1.73,7.24,92.6
+BATCH-1533,2025-10-17,Tropical Twist,Beverage,Tropical,Plant-A,EsterLabs,44.09,37.46,1.76,6.29,97.37
+BATCH-1534,2025-10-17,Tropical Twist,Beverage,Tropical,Pilot-Lab,EsterLabs,27.19,69.21,0.84,7.09,85.2

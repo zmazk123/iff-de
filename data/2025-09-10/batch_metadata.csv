@@ -1,0 +1,11 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1104,2025-09-10,Citrus Burst,Beverage,Citrus,Pilot-Lab,CoolMint,14.75,90.98,1.95,4.48,90.11
+BATCH-1105,2025-09-10,Citrus Burst,Beverage,Citrus,Plant-B,SweetBakery,34.33,51.65,0.69,5.97,97.65
+BATCH-1106,2025-09-10,Vanilla Velvet,Dairy,Vanilla,Pilot-Lab,SavoryCo,34.04,108.08,1.86,5.97,87.81
+BATCH-1107,2025-09-10,Umami Boost,Savory,Umami,Plant-A,SpiceRoute,34.94,37.65,0.83,5.62,96.41
+BATCH-1108,2025-09-10,Mint Chill,Confectionery,Mint,Plant-B,SweetBakery,10.21,58.2,1.27,7.05,96.8
+BATCH-1109,2025-09-10,Tropical Twist,Beverage,Tropical,Plant-B,SpiceRoute,10.16,84.57,1.5,5.11,89.07
+BATCH-1110,2025-09-10,Mint Chill,Confectionery,Mint,Plant-B,VanillaWorks,24.88,95.08,1.38,7.37,86.72
+BATCH-1111,2025-09-10,Caramel Bliss,Bakery,Caramel,Pilot-Lab,CoolMint,17.26,29.59,0.63,3.38,93.71
+BATCH-1112,2025-09-10,Tropical Twist,Beverage,Tropical,Pilot-Lab,SpiceRoute,11.9,28.36,0.54,3.24,87.48
+BATCH-1113,2025-09-10,Vanilla Velvet,Dairy,Vanilla,Pilot-Lab,CoolMint,19.07,49.07,0.4,4.86,91.05

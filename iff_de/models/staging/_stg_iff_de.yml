@@ -1,0 +1,214 @@
+models:
+  - name: stg_batch_metadata
+    description: "A cleaned up latest batch data. Added surrogate key computed on batch_id."
+    columns:
+      - name: batch_id
+        data_tests:
+          - unique
+          - not_null
+      - name: production_date
+        data_tests:
+          - not_null
+      - name: flavor_name
+        data_tests:
+          - not_null
+      - name: category
+        data_tests:
+          - not_null
+      - name: key_note
+        data_tests:
+          - not_null
+      - name: facility
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Plant-B','Plant-A','Pilot-Lab']
+      - name: supplier
+        data_tests:
+          - not_null
+      - name: total_weight_kg
+        data_tests:
+          - not_null
+          - positive_number
+      - name: cost_per_kg
+        data_tests:
+          - not_null
+          - positive_number
+      - name: moisture_pct
+        data_tests:
+          - not_null
+          - is_between:
+              arguments:
+                from: 0
+                to: 1
+      - name: ph
+        data_tests:
+          - not_null
+          - is_between:
+              arguments:
+                from: 0
+                to: 14
+      - name: yield_pct
+        data_tests:
+          - not_null
+          - is_between:
+              arguments:
+                from: 0
+                to: 1
+      - name: ingestion_date
+        data_tests:
+          - not_null
+
+  - name: stg_customer_orders
+    description: "A cleaned up latest customer orders data. Added surrogate key computed on batch_id."
+    columns:
+      - name: order_id
+        data_tests:
+          - unique
+          - not_null
+      - name: order_date
+        data_tests:
+          - not_null
+      - name: due_date
+        data_tests:
+          - not_null
+      - name: customer
+        data_tests:
+          - not_null
+      - name: region
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['EU','APAC','LATAM']
+      - name: batch_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_batch_metadata')
+                field: batch_id
+      - name: qty_kg
+        data_tests:
+          - not_null
+          - positive_number
+      - name: price_per_kg
+        data_tests:
+          - not_null
+          - positive_number
+      - name: ingestion_date
+        data_tests:
+          - not_null
+
+  - name: stg_formulation_components
+    description: "A cleaned up latest formulation components data. Added surrogate key computed on batch_id and rm_code."
+    columns:
+      - name: formulation_component_id
+        data_tests:
+          - unique
+          - not_null
+      - name: batch_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_batch_metadata')
+                field: batch_id
+      - name: rm_code
+        data_tests:
+          - not_null
+      - name: rm_name
+        data_tests:
+          - not_null
+      - name: rm_desc
+        data_tests:
+          - not_null
+      - name: component_pct
+        data_tests:
+          - not_null
+          - is_between:
+              arguments:
+                from: 0
+                to: 1
+      - name: ingestion_date
+        data_tests:
+          - not_null
+
+  - name: stg_panel_ratings
+    description: "A cleaned up latest panel ratings data. Added surrogate key computed on batch_id."
+    columns:
+      - name: panel_rating_id
+        data_tests:
+          - unique
+          - not_null
+      - name: evaluation_date
+        data_tests:
+          - not_null
+      - name: batch_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_batch_metadata')
+                field: batch_id
+      - name: panelist_id
+        data_tests:
+          - not_null
+      - name: region
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['EU','APAC','LATAM']
+      - name: intensity
+        data_tests:
+          - not_null
+          - is_between:
+              arguments:
+                from: 1
+                to: 9
+      - name: preference
+        data_tests:
+          - not_null
+          - is_between:
+              arguments:
+                from: 1
+                to: 5
+      - name: off_note
+        data_tests:
+          - not_null
+          - is_between:
+              arguments:
+                from: 0
+                to: 3
+      - name: comments
+        data_tests:
+          - not_null
+      - name: ingestion_date
+        data_tests:
+          - not_null
+
+  - name: stg_raw_material_prices
+    description: "A cleaned up latest raw material prices data. Added surrogate key computed on batch_id."
+    columns:
+      - name: raw_material_price_id
+        data_tests:
+          - unique
+          - not_null
+      - name: date
+        data_tests:
+          - not_null
+      - name: rm_code
+        data_tests:
+          - not_null
+      - name: rm_name
+        data_tests:
+          - not_null
+      - name: market_price_usd_per_kg
+        data_tests:
+          - not_null
+          - positive_number
+      - name: supplier
+        data_tests:
+          - not_null
+      - name: ingestion_date
+        data_tests:
+          - not_null

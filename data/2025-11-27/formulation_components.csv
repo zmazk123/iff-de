@@ -1,0 +1,51 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-2010,RM-MAP-04,Maple Lactone,Maple note,22.69
+BATCH-2010,RM-MEN-05,Menthol,Mint cooling,15.1
+BATCH-2010,RM-MSG-06,MSG,Savory enhancer,19.81
+BATCH-2011,RM-CAR-07,Caramel Furanone,Caramel note,4.66
+BATCH-2011,RM-ETH-03,Ethyl Butyrate,Fruity ester,19.97
+BATCH-2011,RM-MAP-04,Maple Lactone,Maple note,3.7
+BATCH-2011,RM-VAN-02,Vanillin,Vanilla aldehyde,17.29
+BATCH-2012,RM-ANA-08,Anethole,Spice note,22.94
+BATCH-2012,RM-MEN-05,Menthol,Mint cooling,5.29
+BATCH-2012,RM-CAR-07,Caramel Furanone,Caramel note,13.63
+BATCH-2013,RM-MSG-06,MSG,Savory enhancer,11.04
+BATCH-2013,RM-MEN-05,Menthol,Mint cooling,8.26
+BATCH-2013,RM-MAP-04,Maple Lactone,Maple note,19.37
+BATCH-2013,RM-ETH-03,Ethyl Butyrate,Fruity ester,14.67
+BATCH-2013,RM-LIM-01,Limonene,Citrus terpene,10.71
+BATCH-2014,RM-LIM-01,Limonene,Citrus terpene,23.97
+BATCH-2014,RM-CAR-07,Caramel Furanone,Caramel note,4.5
+BATCH-2014,RM-ETH-03,Ethyl Butyrate,Fruity ester,9.6
+BATCH-2014,RM-MEN-05,Menthol,Mint cooling,16.06
+BATCH-2015,RM-MAP-04,Maple Lactone,Maple note,10.64
+BATCH-2015,RM-ANA-08,Anethole,Spice note,12.31
+BATCH-2015,RM-LIM-01,Limonene,Citrus terpene,4.17
+BATCH-2016,RM-MAP-04,Maple Lactone,Maple note,5.29
+BATCH-2016,RM-MSG-06,MSG,Savory enhancer,4.81
+BATCH-2016,RM-ETH-03,Ethyl Butyrate,Fruity ester,17.45
+BATCH-2016,RM-MEN-05,Menthol,Mint cooling,23.05
+BATCH-2016,RM-VAN-02,Vanillin,Vanilla aldehyde,24.04
+BATCH-2017,RM-MEN-05,Menthol,Mint cooling,3.13
+BATCH-2017,RM-VAN-02,Vanillin,Vanilla aldehyde,2.87
+BATCH-2017,RM-ETH-03,Ethyl Butyrate,Fruity ester,22.53
+BATCH-2018,RM-MAP-04,Maple Lactone,Maple note,4.89
+BATCH-2018,RM-ANA-08,Anethole,Spice note,17.58
+BATCH-2018,RM-MEN-05,Menthol,Mint cooling,20.11
+BATCH-2018,RM-MSG-06,MSG,Savory enhancer,19.42
+BATCH-2019,RM-MEN-05,Menthol,Mint cooling,12.68
+BATCH-2019,RM-CAR-07,Caramel Furanone,Caramel note,3.97
+BATCH-2019,RM-MSG-06,MSG,Savory enhancer,14.1
+BATCH-2019,RM-ETH-03,Ethyl Butyrate,Fruity ester,3.44
+BATCH-2020,RM-CAR-07,Caramel Furanone,Caramel note,8.97
+BATCH-2020,RM-MAP-04,Maple Lactone,Maple note,8.71
+BATCH-2020,RM-MEN-05,Menthol,Mint cooling,22.47
+BATCH-2021,RM-CAR-07,Caramel Furanone,Caramel note,19.18
+BATCH-2021,RM-MSG-06,MSG,Savory enhancer,6.65
+BATCH-2021,RM-MAP-04,Maple Lactone,Maple note,22.01
+BATCH-2021,RM-VAN-02,Vanillin,Vanilla aldehyde,19.5
+BATCH-2021,RM-ANA-08,Anethole,Spice note,6.15
+BATCH-2022,RM-LIM-01,Limonene,Citrus terpene,19.39
+BATCH-2022,RM-ETH-03,Ethyl Butyrate,Fruity ester,7.89
+BATCH-2022,RM-CAR-07,Caramel Furanone,Caramel note,9.95
+BATCH-2022,RM-MEN-05,Menthol,Mint cooling,24.1

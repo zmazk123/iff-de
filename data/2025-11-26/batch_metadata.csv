@@ -1,0 +1,12 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1999,2025-11-26,Umami Boost,Savory,Umami,Plant-B,SweetBakery,30.55,72.54,1.58,4.43,97.58
+BATCH-2000,2025-11-26,Smoky Maple,Savory,Maple,Pilot-Lab,VanillaWorks,10.98,79.41,1.73,6.25,93.18
+BATCH-2001,2025-11-26,Caramel Bliss,Bakery,Caramel,Pilot-Lab,SavoryCo,19.91,82.7,0.98,7.03,85.49
+BATCH-2002,2025-11-26,Vanilla Velvet,Dairy,Vanilla,Pilot-Lab,SpiceRoute,42.2,80.22,1.98,6.0,93.5
+BATCH-2003,2025-11-26,Tropical Twist,Beverage,Tropical,Pilot-Lab,SavoryCo,21.89,62.91,1.51,4.43,94.6
+BATCH-2004,2025-11-26,Vanilla Velvet,Dairy,Vanilla,Plant-A,NorthMaple,28.45,117.45,0.84,5.72,85.23
+BATCH-2005,2025-11-26,Berry Pop,Confectionery,Berry,Plant-B,VanillaWorks,10.5,103.8,0.6,5.08,98.97
+BATCH-2006,2025-11-26,Mint Chill,Confectionery,Mint,Pilot-Lab,EsterLabs,40.17,75.48,0.89,5.65,85.78
+BATCH-2007,2025-11-26,Caramel Bliss,Bakery,Caramel,Plant-B,CoolMint,37.53,69.84,1.99,6.54,88.54
+BATCH-2008,2025-11-26,Vanilla Velvet,Dairy,Vanilla,Plant-A,SavoryCo,12.11,95.98,0.16,6.88,90.44
+BATCH-2009,2025-11-26,Vanilla Velvet,Dairy,Vanilla,Pilot-Lab,SavoryCo,34.06,90.46,0.51,3.71,88.55

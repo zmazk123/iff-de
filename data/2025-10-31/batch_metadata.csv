@@ -1,0 +1,14 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1690,2025-10-31,Smoky Maple,Savory,Maple,Plant-B,CoolMint,36.3,101.55,1.73,4.41,96.44
+BATCH-1691,2025-10-31,Mint Chill,Confectionery,Mint,Pilot-Lab,CoolMint,16.47,110.94,0.13,4.26,89.24
+BATCH-1692,2025-10-31,Smoky Maple,Savory,Maple,Plant-B,CitraChem,33.49,105.91,1.55,6.51,89.54
+BATCH-1693,2025-10-31,Caramel Bliss,Bakery,Caramel,Pilot-Lab,CoolMint,15.0,64.97,1.7,5.77,94.46
+BATCH-1694,2025-10-31,Umami Boost,Savory,Umami,Plant-B,NorthMaple,42.04,49.1,1.14,5.97,88.98
+BATCH-1695,2025-10-31,Smoky Maple,Savory,Maple,Plant-B,CitraChem,44.05,106.18,0.7,7.3,87.79
+BATCH-1696,2025-10-31,Berry Pop,Confectionery,Berry,Plant-B,VanillaWorks,36.2,22.97,0.22,7.37,94.91
+BATCH-1697,2025-10-31,Umami Boost,Savory,Umami,Pilot-Lab,CoolMint,38.3,28.25,1.24,7.32,97.92
+BATCH-1698,2025-10-31,Caramel Bliss,Bakery,Caramel,Pilot-Lab,CitraChem,40.65,24.38,0.27,4.39,95.59
+BATCH-1699,2025-10-31,Tropical Twist,Beverage,Tropical,Plant-B,EsterLabs,21.5,49.82,0.6,3.5,98.6
+BATCH-1700,2025-10-31,Caramel Bliss,Bakery,Caramel,Plant-A,SweetBakery,23.6,77.18,1.61,3.41,86.7
+BATCH-1701,2025-10-31,Smoky Maple,Savory,Maple,Pilot-Lab,SpiceRoute,49.74,20.59,1.87,6.9,88.0
+BATCH-1702,2025-10-31,Caramel Bliss,Bakery,Caramel,Plant-B,SweetBakery,20.26,55.66,1.46,3.47,90.83

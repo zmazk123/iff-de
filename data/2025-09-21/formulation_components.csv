@@ -1,0 +1,41 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-1225,RM-VAN-02,Vanillin,Vanilla aldehyde,17.88
+BATCH-1225,RM-CAR-07,Caramel Furanone,Caramel note,4.38
+BATCH-1225,RM-MSG-06,MSG,Savory enhancer,23.14
+BATCH-1225,RM-LIM-01,Limonene,Citrus terpene,16.64
+BATCH-1225,RM-ETH-03,Ethyl Butyrate,Fruity ester,14.82
+BATCH-1226,RM-CAR-07,Caramel Furanone,Caramel note,19.85
+BATCH-1226,RM-ETH-03,Ethyl Butyrate,Fruity ester,22.66
+BATCH-1226,RM-MEN-05,Menthol,Mint cooling,18.67
+BATCH-1227,RM-MAP-04,Maple Lactone,Maple note,19.08
+BATCH-1227,RM-MSG-06,MSG,Savory enhancer,3.83
+BATCH-1227,RM-VAN-02,Vanillin,Vanilla aldehyde,3.5
+BATCH-1227,RM-CAR-07,Caramel Furanone,Caramel note,2.36
+BATCH-1228,RM-CAR-07,Caramel Furanone,Caramel note,12.18
+BATCH-1228,RM-MAP-04,Maple Lactone,Maple note,11.83
+BATCH-1228,RM-MEN-05,Menthol,Mint cooling,22.54
+BATCH-1228,RM-ETH-03,Ethyl Butyrate,Fruity ester,17.43
+BATCH-1228,RM-VAN-02,Vanillin,Vanilla aldehyde,14.55
+BATCH-1229,RM-CAR-07,Caramel Furanone,Caramel note,15.55
+BATCH-1229,RM-VAN-02,Vanillin,Vanilla aldehyde,23.33
+BATCH-1229,RM-ETH-03,Ethyl Butyrate,Fruity ester,3.24
+BATCH-1229,RM-MEN-05,Menthol,Mint cooling,21.15
+BATCH-1230,RM-ETH-03,Ethyl Butyrate,Fruity ester,23.78
+BATCH-1230,RM-LIM-01,Limonene,Citrus terpene,20.88
+BATCH-1230,RM-MEN-05,Menthol,Mint cooling,15.06
+BATCH-1230,RM-MSG-06,MSG,Savory enhancer,23.15
+BATCH-1230,RM-CAR-07,Caramel Furanone,Caramel note,6.66
+BATCH-1231,RM-LIM-01,Limonene,Citrus terpene,8.03
+BATCH-1231,RM-ANA-08,Anethole,Spice note,8.15
+BATCH-1231,RM-ETH-03,Ethyl Butyrate,Fruity ester,6.2
+BATCH-1232,RM-MEN-05,Menthol,Mint cooling,18.21
+BATCH-1232,RM-MAP-04,Maple Lactone,Maple note,2.73
+BATCH-1232,RM-ANA-08,Anethole,Spice note,9.69
+BATCH-1232,RM-ETH-03,Ethyl Butyrate,Fruity ester,6.21
+BATCH-1233,RM-MAP-04,Maple Lactone,Maple note,4.1
+BATCH-1233,RM-VAN-02,Vanillin,Vanilla aldehyde,12.35
+BATCH-1233,RM-LIM-01,Limonene,Citrus terpene,21.28
+BATCH-1234,RM-ETH-03,Ethyl Butyrate,Fruity ester,12.21
+BATCH-1234,RM-LIM-01,Limonene,Citrus terpene,24.8
+BATCH-1234,RM-MSG-06,MSG,Savory enhancer,1.32
+BATCH-1234,RM-ANA-08,Anethole,Spice note,3.66

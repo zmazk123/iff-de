@@ -1,0 +1,13 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1390,2025-10-05,Berry Pop,Confectionery,Berry,Pilot-Lab,NorthMaple,22.83,96.19,0.37,4.06,97.17
+BATCH-1391,2025-10-05,Umami Boost,Savory,Umami,Plant-B,CoolMint,33.69,68.97,0.94,6.16,90.18
+BATCH-1392,2025-10-05,Smoky Maple,Savory,Maple,Plant-A,NorthMaple,22.71,92.04,1.69,4.84,90.59
+BATCH-1393,2025-10-05,Umami Boost,Savory,Umami,Plant-A,SweetBakery,36.93,99.99,1.67,4.56,88.95
+BATCH-1394,2025-10-05,Smoky Maple,Savory,Maple,Plant-A,VanillaWorks,23.44,52.94,0.45,3.17,96.13
+BATCH-1395,2025-10-05,Citrus Burst,Beverage,Citrus,Plant-B,NorthMaple,20.56,51.43,0.59,7.28,92.28
+BATCH-1396,2025-10-05,Citrus Burst,Beverage,Citrus,Pilot-Lab,CoolMint,48.13,26.1,1.28,3.13,96.45
+BATCH-1397,2025-10-05,Berry Pop,Confectionery,Berry,Plant-A,SavoryCo,43.92,53.12,1.99,6.87,94.11
+BATCH-1398,2025-10-05,Caramel Bliss,Bakery,Caramel,Plant-B,NorthMaple,33.13,98.21,1.01,5.08,93.05
+BATCH-1399,2025-10-05,Umami Boost,Savory,Umami,Plant-A,CoolMint,30.24,39.46,0.63,6.82,90.62
+BATCH-1400,2025-10-05,Mint Chill,Confectionery,Mint,Pilot-Lab,CoolMint,24.87,38.69,0.23,7.45,93.22
+BATCH-1401,2025-10-05,Umami Boost,Savory,Umami,Plant-B,SweetBakery,26.72,43.73,0.44,5.06,96.69

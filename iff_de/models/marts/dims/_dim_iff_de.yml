@@ -1,0 +1,15 @@
+models:
+  - name: dim_raw_materials
+    description: "A new table derived from formulation components and raw material prices. Contains distinct raw materials!"
+    columns:
+      - name: raw_material_id
+        data_tests:
+          - unique
+          - not_null
+      - name: rm_code
+        data_tests:
+          - unique
+          - not_null
+      - name: rm_name
+        data_tests:
+          - not_null

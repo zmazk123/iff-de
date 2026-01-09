@@ -1,0 +1,42 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-1104,RM-ETH-03,Ethyl Butyrate,Fruity ester,2.3
+BATCH-1104,RM-VAN-02,Vanillin,Vanilla aldehyde,10.86
+BATCH-1104,RM-MSG-06,MSG,Savory enhancer,6.22
+BATCH-1104,RM-MEN-05,Menthol,Mint cooling,14.93
+BATCH-1105,RM-ETH-03,Ethyl Butyrate,Fruity ester,15.54
+BATCH-1105,RM-CAR-07,Caramel Furanone,Caramel note,17.36
+BATCH-1105,RM-MSG-06,MSG,Savory enhancer,9.37
+BATCH-1105,RM-ANA-08,Anethole,Spice note,22.84
+BATCH-1105,RM-MAP-04,Maple Lactone,Maple note,11.83
+BATCH-1106,RM-ANA-08,Anethole,Spice note,12.44
+BATCH-1106,RM-VAN-02,Vanillin,Vanilla aldehyde,14.61
+BATCH-1106,RM-MSG-06,MSG,Savory enhancer,13.29
+BATCH-1106,RM-ETH-03,Ethyl Butyrate,Fruity ester,18.31
+BATCH-1107,RM-MEN-05,Menthol,Mint cooling,9.54
+BATCH-1107,RM-ETH-03,Ethyl Butyrate,Fruity ester,20.59
+BATCH-1107,RM-MSG-06,MSG,Savory enhancer,13.97
+BATCH-1108,RM-MAP-04,Maple Lactone,Maple note,1.95
+BATCH-1108,RM-CAR-07,Caramel Furanone,Caramel note,24.54
+BATCH-1108,RM-ETH-03,Ethyl Butyrate,Fruity ester,7.76
+BATCH-1108,RM-MEN-05,Menthol,Mint cooling,8.32
+BATCH-1108,RM-LIM-01,Limonene,Citrus terpene,2.96
+BATCH-1109,RM-MSG-06,MSG,Savory enhancer,16.56
+BATCH-1109,RM-ETH-03,Ethyl Butyrate,Fruity ester,8.04
+BATCH-1109,RM-CAR-07,Caramel Furanone,Caramel note,11.08
+BATCH-1109,RM-VAN-02,Vanillin,Vanilla aldehyde,21.18
+BATCH-1109,RM-LIM-01,Limonene,Citrus terpene,20.8
+BATCH-1110,RM-MAP-04,Maple Lactone,Maple note,2.58
+BATCH-1110,RM-ANA-08,Anethole,Spice note,15.18
+BATCH-1110,RM-MEN-05,Menthol,Mint cooling,24.22
+BATCH-1111,RM-CAR-07,Caramel Furanone,Caramel note,19.57
+BATCH-1111,RM-ETH-03,Ethyl Butyrate,Fruity ester,14.79
+BATCH-1111,RM-VAN-02,Vanillin,Vanilla aldehyde,16.74
+BATCH-1111,RM-MSG-06,MSG,Savory enhancer,22.84
+BATCH-1112,RM-VAN-02,Vanillin,Vanilla aldehyde,16.32
+BATCH-1112,RM-MSG-06,MSG,Savory enhancer,10.06
+BATCH-1112,RM-MEN-05,Menthol,Mint cooling,18.15
+BATCH-1112,RM-CAR-07,Caramel Furanone,Caramel note,4.33
+BATCH-1113,RM-VAN-02,Vanillin,Vanilla aldehyde,3.09
+BATCH-1113,RM-MEN-05,Menthol,Mint cooling,8.26
+BATCH-1113,RM-MAP-04,Maple Lactone,Maple note,6.09
+BATCH-1113,RM-CAR-07,Caramel Furanone,Caramel note,15.23

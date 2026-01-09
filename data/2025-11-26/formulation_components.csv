@@ -1,0 +1,42 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-1999,RM-ETH-03,Ethyl Butyrate,Fruity ester,10.18
+BATCH-1999,RM-VAN-02,Vanillin,Vanilla aldehyde,24.69
+BATCH-1999,RM-LIM-01,Limonene,Citrus terpene,5.06
+BATCH-1999,RM-MEN-05,Menthol,Mint cooling,9.12
+BATCH-1999,RM-CAR-07,Caramel Furanone,Caramel note,13.14
+BATCH-2000,RM-LIM-01,Limonene,Citrus terpene,1.97
+BATCH-2000,RM-VAN-02,Vanillin,Vanilla aldehyde,3.4
+BATCH-2000,RM-ETH-03,Ethyl Butyrate,Fruity ester,14.42
+BATCH-2001,RM-MAP-04,Maple Lactone,Maple note,12.39
+BATCH-2001,RM-MSG-06,MSG,Savory enhancer,17.5
+BATCH-2001,RM-ETH-03,Ethyl Butyrate,Fruity ester,12.56
+BATCH-2001,RM-ANA-08,Anethole,Spice note,3.15
+BATCH-2001,RM-LIM-01,Limonene,Citrus terpene,8.67
+BATCH-2002,RM-MAP-04,Maple Lactone,Maple note,23.99
+BATCH-2002,RM-ETH-03,Ethyl Butyrate,Fruity ester,9.45
+BATCH-2002,RM-MEN-05,Menthol,Mint cooling,4.59
+BATCH-2003,RM-MAP-04,Maple Lactone,Maple note,17.22
+BATCH-2003,RM-MEN-05,Menthol,Mint cooling,18.65
+BATCH-2003,RM-LIM-01,Limonene,Citrus terpene,22.24
+BATCH-2003,RM-ETH-03,Ethyl Butyrate,Fruity ester,17.14
+BATCH-2004,RM-ANA-08,Anethole,Spice note,3.27
+BATCH-2004,RM-MAP-04,Maple Lactone,Maple note,21.99
+BATCH-2004,RM-ETH-03,Ethyl Butyrate,Fruity ester,14.47
+BATCH-2005,RM-MEN-05,Menthol,Mint cooling,3.79
+BATCH-2005,RM-ANA-08,Anethole,Spice note,4.54
+BATCH-2005,RM-ETH-03,Ethyl Butyrate,Fruity ester,14.38
+BATCH-2005,RM-CAR-07,Caramel Furanone,Caramel note,10.4
+BATCH-2006,RM-CAR-07,Caramel Furanone,Caramel note,18.24
+BATCH-2006,RM-VAN-02,Vanillin,Vanilla aldehyde,9.1
+BATCH-2006,RM-LIM-01,Limonene,Citrus terpene,9.39
+BATCH-2007,RM-MAP-04,Maple Lactone,Maple note,17.12
+BATCH-2007,RM-VAN-02,Vanillin,Vanilla aldehyde,6.24
+BATCH-2007,RM-ETH-03,Ethyl Butyrate,Fruity ester,12.05
+BATCH-2008,RM-MEN-05,Menthol,Mint cooling,13.77
+BATCH-2008,RM-CAR-07,Caramel Furanone,Caramel note,5.26
+BATCH-2008,RM-LIM-01,Limonene,Citrus terpene,10.58
+BATCH-2008,RM-ANA-08,Anethole,Spice note,10.42
+BATCH-2008,RM-MAP-04,Maple Lactone,Maple note,11.63
+BATCH-2009,RM-CAR-07,Caramel Furanone,Caramel note,4.62
+BATCH-2009,RM-MAP-04,Maple Lactone,Maple note,17.33
+BATCH-2009,RM-VAN-02,Vanillin,Vanilla aldehyde,8.46

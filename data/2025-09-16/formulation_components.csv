@@ -1,0 +1,40 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-1169,RM-VAN-02,Vanillin,Vanilla aldehyde,5.24
+BATCH-1169,RM-CAR-07,Caramel Furanone,Caramel note,24.68
+BATCH-1169,RM-ANA-08,Anethole,Spice note,13.34
+BATCH-1169,RM-ETH-03,Ethyl Butyrate,Fruity ester,11.71
+BATCH-1169,RM-LIM-01,Limonene,Citrus terpene,17.6
+BATCH-1170,RM-VAN-02,Vanillin,Vanilla aldehyde,13.69
+BATCH-1170,RM-LIM-01,Limonene,Citrus terpene,3.95
+BATCH-1170,RM-MAP-04,Maple Lactone,Maple note,4.1
+BATCH-1170,RM-MSG-06,MSG,Savory enhancer,20.35
+BATCH-1171,RM-ETH-03,Ethyl Butyrate,Fruity ester,24.83
+BATCH-1171,RM-MAP-04,Maple Lactone,Maple note,14.22
+BATCH-1171,RM-CAR-07,Caramel Furanone,Caramel note,11.69
+BATCH-1171,RM-ANA-08,Anethole,Spice note,5.1
+BATCH-1171,RM-MSG-06,MSG,Savory enhancer,2.78
+BATCH-1172,RM-MEN-05,Menthol,Mint cooling,13.24
+BATCH-1172,RM-ANA-08,Anethole,Spice note,8.04
+BATCH-1172,RM-ETH-03,Ethyl Butyrate,Fruity ester,5.15
+BATCH-1172,RM-LIM-01,Limonene,Citrus terpene,1.73
+BATCH-1173,RM-MSG-06,MSG,Savory enhancer,1.33
+BATCH-1173,RM-MAP-04,Maple Lactone,Maple note,8.98
+BATCH-1173,RM-VAN-02,Vanillin,Vanilla aldehyde,3.43
+BATCH-1174,RM-ANA-08,Anethole,Spice note,5.58
+BATCH-1174,RM-CAR-07,Caramel Furanone,Caramel note,1.42
+BATCH-1174,RM-LIM-01,Limonene,Citrus terpene,4.61
+BATCH-1174,RM-MEN-05,Menthol,Mint cooling,17.71
+BATCH-1175,RM-CAR-07,Caramel Furanone,Caramel note,24.42
+BATCH-1175,RM-ANA-08,Anethole,Spice note,7.37
+BATCH-1175,RM-ETH-03,Ethyl Butyrate,Fruity ester,3.31
+BATCH-1175,RM-LIM-01,Limonene,Citrus terpene,1.06
+BATCH-1175,RM-MAP-04,Maple Lactone,Maple note,5.57
+BATCH-1176,RM-ETH-03,Ethyl Butyrate,Fruity ester,6.18
+BATCH-1176,RM-CAR-07,Caramel Furanone,Caramel note,4.65
+BATCH-1176,RM-VAN-02,Vanillin,Vanilla aldehyde,2.17
+BATCH-1176,RM-MSG-06,MSG,Savory enhancer,13.13
+BATCH-1176,RM-MEN-05,Menthol,Mint cooling,18.1
+BATCH-1177,RM-ANA-08,Anethole,Spice note,11.96
+BATCH-1177,RM-CAR-07,Caramel Furanone,Caramel note,2.46
+BATCH-1177,RM-MAP-04,Maple Lactone,Maple note,16.29
+BATCH-1177,RM-MEN-05,Menthol,Mint cooling,4.99

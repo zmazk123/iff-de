@@ -1,0 +1,13 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1535,2025-10-18,Vanilla Velvet,Dairy,Vanilla,Plant-B,CoolMint,13.63,27.1,0.8,6.65,85.94
+BATCH-1536,2025-10-18,Tropical Twist,Beverage,Tropical,Pilot-Lab,SweetBakery,14.23,112.31,1.49,3.48,97.23
+BATCH-1537,2025-10-18,Berry Pop,Confectionery,Berry,Plant-B,SavoryCo,36.15,59.37,1.72,5.31,91.69
+BATCH-1538,2025-10-18,Berry Pop,Confectionery,Berry,Plant-B,SweetBakery,19.49,78.43,0.75,6.44,95.8
+BATCH-1539,2025-10-18,Smoky Maple,Savory,Maple,Plant-B,NorthMaple,34.07,57.38,1.42,5.59,86.28
+BATCH-1540,2025-10-18,Berry Pop,Confectionery,Berry,Plant-A,SavoryCo,34.34,109.55,0.93,4.98,98.31
+BATCH-1541,2025-10-18,Berry Pop,Confectionery,Berry,Pilot-Lab,EsterLabs,23.65,46.46,1.61,6.88,96.71
+BATCH-1542,2025-10-18,Mint Chill,Confectionery,Mint,Pilot-Lab,SavoryCo,34.88,114.89,0.3,3.08,90.38
+BATCH-1543,2025-10-18,Mint Chill,Confectionery,Mint,Plant-B,NorthMaple,31.33,87.18,1.8,3.83,96.3
+BATCH-1544,2025-10-18,Umami Boost,Savory,Umami,Plant-A,CitraChem,40.75,38.46,0.94,4.62,90.39
+BATCH-1545,2025-10-18,Mint Chill,Confectionery,Mint,Plant-B,EsterLabs,42.56,42.42,0.44,3.75,96.62
+BATCH-1546,2025-10-18,Vanilla Velvet,Dairy,Vanilla,Plant-B,CoolMint,35.51,51.4,0.74,6.0,88.4

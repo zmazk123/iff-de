@@ -1,0 +1,11 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1402,2025-10-06,Tropical Twist,Beverage,Tropical,Plant-B,VanillaWorks,34.56,68.74,0.69,6.05,93.16
+BATCH-1403,2025-10-06,Smoky Maple,Savory,Maple,Plant-A,SavoryCo,39.33,85.15,1.73,3.39,96.98
+BATCH-1404,2025-10-06,Citrus Burst,Beverage,Citrus,Plant-B,CitraChem,23.19,92.32,0.38,3.14,90.51
+BATCH-1405,2025-10-06,Citrus Burst,Beverage,Citrus,Plant-A,SavoryCo,20.64,62.6,1.46,3.86,88.88
+BATCH-1406,2025-10-06,Caramel Bliss,Bakery,Caramel,Plant-A,EsterLabs,40.84,78.76,1.79,7.46,89.55
+BATCH-1407,2025-10-06,Tropical Twist,Beverage,Tropical,Plant-B,VanillaWorks,28.63,85.89,1.45,3.7,90.6
+BATCH-1408,2025-10-06,Vanilla Velvet,Dairy,Vanilla,Plant-A,SavoryCo,19.52,81.18,1.88,4.4,89.05
+BATCH-1409,2025-10-06,Tropical Twist,Beverage,Tropical,Plant-B,SavoryCo,34.04,89.94,0.22,5.77,98.37
+BATCH-1410,2025-10-06,Citrus Burst,Beverage,Citrus,Plant-B,CitraChem,23.24,98.34,1.24,4.92,90.64
+BATCH-1411,2025-10-06,Umami Boost,Savory,Umami,Pilot-Lab,NorthMaple,28.0,95.16,1.82,6.66,96.12

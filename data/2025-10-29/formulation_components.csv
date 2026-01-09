@@ -1,0 +1,39 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-1668,RM-CAR-07,Caramel Furanone,Caramel note,18.89
+BATCH-1668,RM-MSG-06,MSG,Savory enhancer,7.67
+BATCH-1668,RM-VAN-02,Vanillin,Vanilla aldehyde,24.72
+BATCH-1668,RM-MEN-05,Menthol,Mint cooling,23.46
+BATCH-1669,RM-MEN-05,Menthol,Mint cooling,6.83
+BATCH-1669,RM-CAR-07,Caramel Furanone,Caramel note,11.65
+BATCH-1669,RM-MAP-04,Maple Lactone,Maple note,13.66
+BATCH-1669,RM-ETH-03,Ethyl Butyrate,Fruity ester,18.58
+BATCH-1670,RM-MAP-04,Maple Lactone,Maple note,14.74
+BATCH-1670,RM-ETH-03,Ethyl Butyrate,Fruity ester,11.21
+BATCH-1670,RM-MEN-05,Menthol,Mint cooling,17.67
+BATCH-1670,RM-VAN-02,Vanillin,Vanilla aldehyde,16.21
+BATCH-1671,RM-MEN-05,Menthol,Mint cooling,8.65
+BATCH-1671,RM-MAP-04,Maple Lactone,Maple note,18.79
+BATCH-1671,RM-CAR-07,Caramel Furanone,Caramel note,15.74
+BATCH-1671,RM-MSG-06,MSG,Savory enhancer,2.25
+BATCH-1671,RM-ETH-03,Ethyl Butyrate,Fruity ester,1.25
+BATCH-1672,RM-LIM-01,Limonene,Citrus terpene,16.2
+BATCH-1672,RM-MEN-05,Menthol,Mint cooling,15.46
+BATCH-1672,RM-VAN-02,Vanillin,Vanilla aldehyde,10.07
+BATCH-1672,RM-ETH-03,Ethyl Butyrate,Fruity ester,10.14
+BATCH-1672,RM-CAR-07,Caramel Furanone,Caramel note,23.64
+BATCH-1673,RM-MAP-04,Maple Lactone,Maple note,21.42
+BATCH-1673,RM-LIM-01,Limonene,Citrus terpene,11.87
+BATCH-1673,RM-MEN-05,Menthol,Mint cooling,17.1
+BATCH-1673,RM-MSG-06,MSG,Savory enhancer,17.57
+BATCH-1674,RM-MEN-05,Menthol,Mint cooling,8.46
+BATCH-1674,RM-CAR-07,Caramel Furanone,Caramel note,7.34
+BATCH-1674,RM-ETH-03,Ethyl Butyrate,Fruity ester,4.26
+BATCH-1674,RM-VAN-02,Vanillin,Vanilla aldehyde,15.16
+BATCH-1675,RM-VAN-02,Vanillin,Vanilla aldehyde,5.09
+BATCH-1675,RM-ETH-03,Ethyl Butyrate,Fruity ester,24.79
+BATCH-1675,RM-LIM-01,Limonene,Citrus terpene,12.91
+BATCH-1675,RM-MAP-04,Maple Lactone,Maple note,24.73
+BATCH-1676,RM-LIM-01,Limonene,Citrus terpene,20.73
+BATCH-1676,RM-MSG-06,MSG,Savory enhancer,19.08
+BATCH-1676,RM-ANA-08,Anethole,Spice note,20.7
+BATCH-1676,RM-MAP-04,Maple Lactone,Maple note,19.33

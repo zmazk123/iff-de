@@ -1,0 +1,15 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1295,2025-09-27,Citrus Burst,Beverage,Citrus,Plant-A,SweetBakery,46.87,97.79,0.88,6.44,91.86
+BATCH-1296,2025-09-27,Berry Pop,Confectionery,Berry,Plant-B,EsterLabs,17.77,39.65,0.52,4.9,87.76
+BATCH-1297,2025-09-27,Caramel Bliss,Bakery,Caramel,Plant-A,SavoryCo,15.81,75.51,1.92,5.47,85.74
+BATCH-1298,2025-09-27,Vanilla Velvet,Dairy,Vanilla,Pilot-Lab,CoolMint,34.09,65.53,0.85,6.43,96.76
+BATCH-1299,2025-09-27,Vanilla Velvet,Dairy,Vanilla,Plant-A,SweetBakery,19.16,63.65,1.93,6.61,97.45
+BATCH-1300,2025-09-27,Citrus Burst,Beverage,Citrus,Plant-B,EsterLabs,40.41,62.06,0.57,3.57,91.73
+BATCH-1301,2025-09-27,Smoky Maple,Savory,Maple,Pilot-Lab,VanillaWorks,20.6,66.16,1.76,3.55,91.51
+BATCH-1302,2025-09-27,Citrus Burst,Beverage,Citrus,Plant-A,NorthMaple,15.88,116.41,0.19,5.44,85.2
+BATCH-1303,2025-09-27,Caramel Bliss,Bakery,Caramel,Plant-B,NorthMaple,15.89,30.6,0.73,3.78,87.87
+BATCH-1304,2025-09-27,Smoky Maple,Savory,Maple,Plant-B,SweetBakery,11.97,39.75,1.79,4.11,96.02
+BATCH-1305,2025-09-27,Citrus Burst,Beverage,Citrus,Plant-A,SavoryCo,27.31,56.82,0.94,4.42,89.73
+BATCH-1306,2025-09-27,Umami Boost,Savory,Umami,Pilot-Lab,VanillaWorks,48.45,33.98,1.75,3.89,96.43
+BATCH-1307,2025-09-27,Caramel Bliss,Bakery,Caramel,Plant-A,SavoryCo,34.88,115.06,0.48,6.13,87.66
+BATCH-1308,2025-09-27,Smoky Maple,Savory,Maple,Plant-B,VanillaWorks,49.9,103.79,1.42,6.26,86.93

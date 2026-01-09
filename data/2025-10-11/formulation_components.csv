@@ -1,0 +1,41 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-1455,RM-LIM-01,Limonene,Citrus terpene,3.58
+BATCH-1455,RM-MSG-06,MSG,Savory enhancer,20.1
+BATCH-1455,RM-CAR-07,Caramel Furanone,Caramel note,23.72
+BATCH-1455,RM-MEN-05,Menthol,Mint cooling,9.68
+BATCH-1456,RM-MSG-06,MSG,Savory enhancer,15.8
+BATCH-1456,RM-VAN-02,Vanillin,Vanilla aldehyde,17.49
+BATCH-1456,RM-ANA-08,Anethole,Spice note,24.69
+BATCH-1456,RM-LIM-01,Limonene,Citrus terpene,8.71
+BATCH-1456,RM-CAR-07,Caramel Furanone,Caramel note,14.23
+BATCH-1457,RM-ETH-03,Ethyl Butyrate,Fruity ester,5.16
+BATCH-1457,RM-LIM-01,Limonene,Citrus terpene,16.08
+BATCH-1457,RM-MAP-04,Maple Lactone,Maple note,9.07
+BATCH-1457,RM-MEN-05,Menthol,Mint cooling,5.62
+BATCH-1457,RM-ANA-08,Anethole,Spice note,10.6
+BATCH-1458,RM-MEN-05,Menthol,Mint cooling,12.62
+BATCH-1458,RM-LIM-01,Limonene,Citrus terpene,20.15
+BATCH-1458,RM-VAN-02,Vanillin,Vanilla aldehyde,7.06
+BATCH-1458,RM-MSG-06,MSG,Savory enhancer,19.99
+BATCH-1458,RM-ETH-03,Ethyl Butyrate,Fruity ester,8.1
+BATCH-1459,RM-MEN-05,Menthol,Mint cooling,19.94
+BATCH-1459,RM-ANA-08,Anethole,Spice note,16.65
+BATCH-1459,RM-ETH-03,Ethyl Butyrate,Fruity ester,20.65
+BATCH-1459,RM-VAN-02,Vanillin,Vanilla aldehyde,22.3
+BATCH-1459,RM-MAP-04,Maple Lactone,Maple note,2.53
+BATCH-1460,RM-CAR-07,Caramel Furanone,Caramel note,9.39
+BATCH-1460,RM-ETH-03,Ethyl Butyrate,Fruity ester,17.53
+BATCH-1460,RM-LIM-01,Limonene,Citrus terpene,6.6
+BATCH-1460,RM-ANA-08,Anethole,Spice note,17.27
+BATCH-1460,RM-MAP-04,Maple Lactone,Maple note,20.56
+BATCH-1461,RM-ANA-08,Anethole,Spice note,3.14
+BATCH-1461,RM-ETH-03,Ethyl Butyrate,Fruity ester,4.03
+BATCH-1461,RM-VAN-02,Vanillin,Vanilla aldehyde,16.8
+BATCH-1462,RM-MEN-05,Menthol,Mint cooling,18.92
+BATCH-1462,RM-MAP-04,Maple Lactone,Maple note,8.82
+BATCH-1462,RM-LIM-01,Limonene,Citrus terpene,7.77
+BATCH-1462,RM-ANA-08,Anethole,Spice note,10.62
+BATCH-1462,RM-ETH-03,Ethyl Butyrate,Fruity ester,20.5
+BATCH-1463,RM-MEN-05,Menthol,Mint cooling,7.58
+BATCH-1463,RM-ANA-08,Anethole,Spice note,20.21
+BATCH-1463,RM-MAP-04,Maple Lactone,Maple note,24.86

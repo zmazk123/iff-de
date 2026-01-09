@@ -1,0 +1,10 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1412,2025-10-07,Berry Pop,Confectionery,Berry,Pilot-Lab,EsterLabs,44.33,65.7,1.77,3.24,97.23
+BATCH-1413,2025-10-07,Tropical Twist,Beverage,Tropical,Pilot-Lab,NorthMaple,26.83,52.22,1.92,4.93,91.32
+BATCH-1414,2025-10-07,Citrus Burst,Beverage,Citrus,Plant-B,EsterLabs,22.41,101.92,1.93,3.77,95.29
+BATCH-1415,2025-10-07,Vanilla Velvet,Dairy,Vanilla,Plant-B,CoolMint,19.35,105.64,0.56,6.16,86.33
+BATCH-1416,2025-10-07,Mint Chill,Confectionery,Mint,Plant-A,SpiceRoute,28.78,55.88,0.76,6.44,95.44
+BATCH-1417,2025-10-07,Berry Pop,Confectionery,Berry,Plant-A,NorthMaple,44.23,76.69,0.2,6.56,95.54
+BATCH-1418,2025-10-07,Caramel Bliss,Bakery,Caramel,Pilot-Lab,SweetBakery,47.83,62.47,1.11,4.04,89.6
+BATCH-1419,2025-10-07,Citrus Burst,Beverage,Citrus,Plant-A,CoolMint,13.29,22.54,1.21,6.58,93.71
+BATCH-1420,2025-10-07,Citrus Burst,Beverage,Citrus,Plant-B,SavoryCo,20.96,25.04,0.83,4.46,96.0

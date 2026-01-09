@@ -1,0 +1,41 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-1479,RM-LIM-01,Limonene,Citrus terpene,13.97
+BATCH-1479,RM-ANA-08,Anethole,Spice note,15.28
+BATCH-1479,RM-MEN-05,Menthol,Mint cooling,12.33
+BATCH-1479,RM-ETH-03,Ethyl Butyrate,Fruity ester,10.64
+BATCH-1480,RM-VAN-02,Vanillin,Vanilla aldehyde,22.88
+BATCH-1480,RM-ETH-03,Ethyl Butyrate,Fruity ester,16.88
+BATCH-1480,RM-MAP-04,Maple Lactone,Maple note,21.27
+BATCH-1480,RM-CAR-07,Caramel Furanone,Caramel note,8.5
+BATCH-1481,RM-LIM-01,Limonene,Citrus terpene,5.63
+BATCH-1481,RM-ETH-03,Ethyl Butyrate,Fruity ester,13.91
+BATCH-1481,RM-MSG-06,MSG,Savory enhancer,7.59
+BATCH-1481,RM-VAN-02,Vanillin,Vanilla aldehyde,9.87
+BATCH-1481,RM-MAP-04,Maple Lactone,Maple note,3.35
+BATCH-1482,RM-ETH-03,Ethyl Butyrate,Fruity ester,6.82
+BATCH-1482,RM-CAR-07,Caramel Furanone,Caramel note,10.77
+BATCH-1482,RM-MSG-06,MSG,Savory enhancer,19.03
+BATCH-1482,RM-MEN-05,Menthol,Mint cooling,9.93
+BATCH-1483,RM-LIM-01,Limonene,Citrus terpene,2.46
+BATCH-1483,RM-ANA-08,Anethole,Spice note,13.76
+BATCH-1483,RM-CAR-07,Caramel Furanone,Caramel note,3.82
+BATCH-1484,RM-MEN-05,Menthol,Mint cooling,4.3
+BATCH-1484,RM-MSG-06,MSG,Savory enhancer,14.41
+BATCH-1484,RM-VAN-02,Vanillin,Vanilla aldehyde,18.39
+BATCH-1484,RM-MAP-04,Maple Lactone,Maple note,5.66
+BATCH-1485,RM-VAN-02,Vanillin,Vanilla aldehyde,12.14
+BATCH-1485,RM-MAP-04,Maple Lactone,Maple note,12.99
+BATCH-1485,RM-ETH-03,Ethyl Butyrate,Fruity ester,7.35
+BATCH-1485,RM-MSG-06,MSG,Savory enhancer,24.17
+BATCH-1485,RM-MEN-05,Menthol,Mint cooling,7.6
+BATCH-1486,RM-VAN-02,Vanillin,Vanilla aldehyde,3.38
+BATCH-1486,RM-ETH-03,Ethyl Butyrate,Fruity ester,12.58
+BATCH-1486,RM-CAR-07,Caramel Furanone,Caramel note,6.7
+BATCH-1486,RM-LIM-01,Limonene,Citrus terpene,17.89
+BATCH-1487,RM-MEN-05,Menthol,Mint cooling,6.21
+BATCH-1487,RM-MSG-06,MSG,Savory enhancer,9.59
+BATCH-1487,RM-LIM-01,Limonene,Citrus terpene,4.58
+BATCH-1487,RM-ETH-03,Ethyl Butyrate,Fruity ester,18.58
+BATCH-1488,RM-MSG-06,MSG,Savory enhancer,10.3
+BATCH-1488,RM-MEN-05,Menthol,Mint cooling,9.26
+BATCH-1488,RM-ANA-08,Anethole,Spice note,5.25

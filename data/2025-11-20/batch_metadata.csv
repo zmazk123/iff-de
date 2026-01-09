@@ -1,0 +1,12 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1933,2025-11-20,Smoky Maple,Savory,Maple,Pilot-Lab,SavoryCo,27.74,68.03,1.09,6.67,94.22
+BATCH-1934,2025-11-20,Citrus Burst,Beverage,Citrus,Plant-A,SweetBakery,39.47,76.21,1.54,4.29,96.34
+BATCH-1935,2025-11-20,Smoky Maple,Savory,Maple,Plant-B,VanillaWorks,32.92,74.2,1.63,5.66,97.23
+BATCH-1936,2025-11-20,Smoky Maple,Savory,Maple,Pilot-Lab,VanillaWorks,36.74,112.28,1.38,4.09,95.85
+BATCH-1937,2025-11-20,Berry Pop,Confectionery,Berry,Plant-A,SavoryCo,39.12,118.36,1.58,3.25,85.55
+BATCH-1938,2025-11-20,Vanilla Velvet,Dairy,Vanilla,Plant-A,SavoryCo,41.04,85.17,0.23,7.45,94.81
+BATCH-1939,2025-11-20,Tropical Twist,Beverage,Tropical,Plant-A,SweetBakery,30.13,102.57,1.27,5.53,92.38
+BATCH-1940,2025-11-20,Berry Pop,Confectionery,Berry,Plant-B,VanillaWorks,46.9,77.02,1.15,5.35,87.73
+BATCH-1941,2025-11-20,Tropical Twist,Beverage,Tropical,Plant-A,EsterLabs,45.91,89.12,0.85,3.23,94.09
+BATCH-1942,2025-11-20,Tropical Twist,Beverage,Tropical,Plant-A,SweetBakery,23.17,36.15,0.7,6.43,92.5
+BATCH-1943,2025-11-20,Berry Pop,Confectionery,Berry,Plant-A,NorthMaple,21.56,106.57,0.41,4.66,98.31

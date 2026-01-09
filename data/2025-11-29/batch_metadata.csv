@@ -1,0 +1,10 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-2037,2025-11-29,Mint Chill,Confectionery,Mint,Plant-B,SavoryCo,11.81,116.04,0.98,5.49,85.27
+BATCH-2038,2025-11-29,Tropical Twist,Beverage,Tropical,Plant-A,VanillaWorks,34.96,31.09,1.11,5.46,97.44
+BATCH-2039,2025-11-29,Smoky Maple,Savory,Maple,Pilot-Lab,CitraChem,13.4,24.85,1.98,6.19,87.57
+BATCH-2040,2025-11-29,Tropical Twist,Beverage,Tropical,Plant-A,SpiceRoute,16.09,106.96,0.56,6.12,91.6
+BATCH-2041,2025-11-29,Tropical Twist,Beverage,Tropical,Pilot-Lab,NorthMaple,47.32,116.14,0.46,6.07,92.18
+BATCH-2042,2025-11-29,Berry Pop,Confectionery,Berry,Plant-A,NorthMaple,12.96,116.48,0.31,6.8,95.45
+BATCH-2043,2025-11-29,Smoky Maple,Savory,Maple,Pilot-Lab,SpiceRoute,41.27,60.49,1.84,4.52,92.39
+BATCH-2044,2025-11-29,Berry Pop,Confectionery,Berry,Plant-B,SweetBakery,16.03,31.02,0.3,4.02,96.04
+BATCH-2045,2025-11-29,Umami Boost,Savory,Umami,Plant-B,EsterLabs,13.77,22.84,1.81,3.4,85.72

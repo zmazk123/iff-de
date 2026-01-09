@@ -1,0 +1,9 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1287,2025-09-26,Caramel Bliss,Bakery,Caramel,Plant-A,SavoryCo,25.75,93.62,1.45,5.26,90.83
+BATCH-1288,2025-09-26,Mint Chill,Confectionery,Mint,Plant-B,SpiceRoute,11.79,52.01,1.8,4.36,93.75
+BATCH-1289,2025-09-26,Umami Boost,Savory,Umami,Pilot-Lab,EsterLabs,40.47,55.96,0.15,4.62,87.01
+BATCH-1290,2025-09-26,Caramel Bliss,Bakery,Caramel,Pilot-Lab,CitraChem,36.73,95.67,1.12,7.22,92.02
+BATCH-1291,2025-09-26,Caramel Bliss,Bakery,Caramel,Plant-B,SpiceRoute,30.44,91.24,1.12,3.53,91.78
+BATCH-1292,2025-09-26,Tropical Twist,Beverage,Tropical,Pilot-Lab,NorthMaple,25.05,66.33,0.2,3.52,96.92
+BATCH-1293,2025-09-26,Mint Chill,Confectionery,Mint,Pilot-Lab,SavoryCo,35.35,50.89,1.92,4.61,90.43
+BATCH-1294,2025-09-26,Tropical Twist,Beverage,Tropical,Plant-B,SavoryCo,32.76,108.17,1.04,4.51,94.95

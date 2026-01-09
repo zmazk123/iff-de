@@ -1,0 +1,14 @@
+iff_de:
+  outputs:
+    dev:
+      dataset: iff_data
+      job_execution_timeout_seconds: 300
+      job_retries: 1
+      keyfile: triple-kingdom-474520-a2-3d3d9b3f6c18.json
+      location: US
+      method: service-account
+      priority: interactive
+      project: triple-kingdom-474520-a2
+      threads: 4
+      type: bigquery
+  target: dev

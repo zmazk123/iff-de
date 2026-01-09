@@ -1,0 +1,11 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1923,2025-11-19,Smoky Maple,Savory,Maple,Plant-B,EsterLabs,47.16,30.19,0.95,3.7,97.09
+BATCH-1924,2025-11-19,Berry Pop,Confectionery,Berry,Plant-A,CitraChem,28.32,45.75,1.94,4.72,95.15
+BATCH-1925,2025-11-19,Umami Boost,Savory,Umami,Plant-B,EsterLabs,40.65,110.17,1.21,5.35,89.01
+BATCH-1926,2025-11-19,Citrus Burst,Beverage,Citrus,Plant-B,SweetBakery,32.8,101.47,0.3,4.48,89.18
+BATCH-1927,2025-11-19,Berry Pop,Confectionery,Berry,Plant-B,SavoryCo,37.27,33.22,0.49,5.35,85.59
+BATCH-1928,2025-11-19,Tropical Twist,Beverage,Tropical,Pilot-Lab,SavoryCo,36.03,25.35,1.92,7.49,98.73
+BATCH-1929,2025-11-19,Mint Chill,Confectionery,Mint,Pilot-Lab,CitraChem,25.74,39.83,0.9,5.95,89.5
+BATCH-1930,2025-11-19,Smoky Maple,Savory,Maple,Plant-B,CitraChem,27.07,73.18,0.92,3.07,86.71
+BATCH-1931,2025-11-19,Smoky Maple,Savory,Maple,Pilot-Lab,VanillaWorks,28.77,41.06,0.69,4.99,91.93
+BATCH-1932,2025-11-19,Vanilla Velvet,Dairy,Vanilla,Pilot-Lab,VanillaWorks,24.69,57.92,1.18,6.67,86.78

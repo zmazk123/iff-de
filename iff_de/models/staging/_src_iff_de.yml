@@ -1,0 +1,31 @@
+sources:
+  - name: iff_data
+    database: triple-kingdom-474520-a2
+    schema: iff_data
+    tables:
+      # It would also make sense to validate date format for ingestion date in the future!
+      - name: batch_metadata
+        columns:
+            - name: ingestion_date
+              data_tests:
+                - not_null
+      - name: customer_orders
+        columns:
+            - name: ingestion_date
+              data_tests:
+                - not_null
+      - name: formulation_components
+        columns:
+            - name: ingestion_date
+              data_tests:
+                - not_null
+      - name: panel_ratings
+        columns:
+            - name: ingestion_date
+              data_tests:
+                - not_null
+      - name: raw_material_prices
+        columns:
+            - name: ingestion_date
+              data_tests:
+                - not_null

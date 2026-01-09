@@ -1,0 +1,42 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-1309,RM-ETH-03,Ethyl Butyrate,Fruity ester,24.87
+BATCH-1309,RM-MSG-06,MSG,Savory enhancer,12.07
+BATCH-1309,RM-ANA-08,Anethole,Spice note,1.56
+BATCH-1309,RM-MAP-04,Maple Lactone,Maple note,8.13
+BATCH-1310,RM-VAN-02,Vanillin,Vanilla aldehyde,21.5
+BATCH-1310,RM-LIM-01,Limonene,Citrus terpene,18.26
+BATCH-1310,RM-MEN-05,Menthol,Mint cooling,18.58
+BATCH-1310,RM-ANA-08,Anethole,Spice note,5.16
+BATCH-1310,RM-ETH-03,Ethyl Butyrate,Fruity ester,15.78
+BATCH-1311,RM-MAP-04,Maple Lactone,Maple note,4.2
+BATCH-1311,RM-MSG-06,MSG,Savory enhancer,24.48
+BATCH-1311,RM-ANA-08,Anethole,Spice note,15.58
+BATCH-1311,RM-MEN-05,Menthol,Mint cooling,11.14
+BATCH-1311,RM-LIM-01,Limonene,Citrus terpene,22.49
+BATCH-1312,RM-ETH-03,Ethyl Butyrate,Fruity ester,21.89
+BATCH-1312,RM-MEN-05,Menthol,Mint cooling,13.04
+BATCH-1312,RM-MAP-04,Maple Lactone,Maple note,12.6
+BATCH-1312,RM-MSG-06,MSG,Savory enhancer,18.13
+BATCH-1313,RM-VAN-02,Vanillin,Vanilla aldehyde,3.62
+BATCH-1313,RM-LIM-01,Limonene,Citrus terpene,9.97
+BATCH-1313,RM-MAP-04,Maple Lactone,Maple note,24.26
+BATCH-1313,RM-MEN-05,Menthol,Mint cooling,3.57
+BATCH-1314,RM-ETH-03,Ethyl Butyrate,Fruity ester,7.46
+BATCH-1314,RM-MEN-05,Menthol,Mint cooling,21.06
+BATCH-1314,RM-LIM-01,Limonene,Citrus terpene,4.64
+BATCH-1314,RM-MSG-06,MSG,Savory enhancer,18.28
+BATCH-1314,RM-CAR-07,Caramel Furanone,Caramel note,16.98
+BATCH-1315,RM-VAN-02,Vanillin,Vanilla aldehyde,10.26
+BATCH-1315,RM-MAP-04,Maple Lactone,Maple note,17.33
+BATCH-1315,RM-ANA-08,Anethole,Spice note,9.87
+BATCH-1315,RM-MSG-06,MSG,Savory enhancer,18.66
+BATCH-1315,RM-ETH-03,Ethyl Butyrate,Fruity ester,13.47
+BATCH-1316,RM-VAN-02,Vanillin,Vanilla aldehyde,20.8
+BATCH-1316,RM-ANA-08,Anethole,Spice note,23.56
+BATCH-1316,RM-MAP-04,Maple Lactone,Maple note,12.29
+BATCH-1317,RM-CAR-07,Caramel Furanone,Caramel note,22.14
+BATCH-1317,RM-ANA-08,Anethole,Spice note,19.51
+BATCH-1317,RM-ETH-03,Ethyl Butyrate,Fruity ester,19.54
+BATCH-1318,RM-MSG-06,MSG,Savory enhancer,8.99
+BATCH-1318,RM-MAP-04,Maple Lactone,Maple note,22.58
+BATCH-1318,RM-MEN-05,Menthol,Mint cooling,16.96

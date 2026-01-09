@@ -1,0 +1,43 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-1933,RM-ANA-08,Anethole,Spice note,24.79
+BATCH-1933,RM-ETH-03,Ethyl Butyrate,Fruity ester,21.79
+BATCH-1933,RM-CAR-07,Caramel Furanone,Caramel note,15.38
+BATCH-1934,RM-ETH-03,Ethyl Butyrate,Fruity ester,3.31
+BATCH-1934,RM-MSG-06,MSG,Savory enhancer,15.06
+BATCH-1934,RM-MAP-04,Maple Lactone,Maple note,9.41
+BATCH-1935,RM-MSG-06,MSG,Savory enhancer,12.65
+BATCH-1935,RM-CAR-07,Caramel Furanone,Caramel note,8.63
+BATCH-1935,RM-LIM-01,Limonene,Citrus terpene,1.89
+BATCH-1935,RM-VAN-02,Vanillin,Vanilla aldehyde,4.08
+BATCH-1936,RM-ANA-08,Anethole,Spice note,21.94
+BATCH-1936,RM-MSG-06,MSG,Savory enhancer,15.03
+BATCH-1936,RM-ETH-03,Ethyl Butyrate,Fruity ester,21.51
+BATCH-1937,RM-ETH-03,Ethyl Butyrate,Fruity ester,9.39
+BATCH-1937,RM-CAR-07,Caramel Furanone,Caramel note,4.53
+BATCH-1937,RM-MAP-04,Maple Lactone,Maple note,15.97
+BATCH-1938,RM-ANA-08,Anethole,Spice note,17.52
+BATCH-1938,RM-CAR-07,Caramel Furanone,Caramel note,9.51
+BATCH-1938,RM-MSG-06,MSG,Savory enhancer,24.65
+BATCH-1938,RM-MEN-05,Menthol,Mint cooling,11.9
+BATCH-1938,RM-MAP-04,Maple Lactone,Maple note,14.11
+BATCH-1939,RM-CAR-07,Caramel Furanone,Caramel note,14.29
+BATCH-1939,RM-ETH-03,Ethyl Butyrate,Fruity ester,2.64
+BATCH-1939,RM-ANA-08,Anethole,Spice note,2.93
+BATCH-1939,RM-MEN-05,Menthol,Mint cooling,22.71
+BATCH-1940,RM-ANA-08,Anethole,Spice note,21.87
+BATCH-1940,RM-MAP-04,Maple Lactone,Maple note,22.19
+BATCH-1940,RM-ETH-03,Ethyl Butyrate,Fruity ester,6.42
+BATCH-1941,RM-VAN-02,Vanillin,Vanilla aldehyde,24.05
+BATCH-1941,RM-CAR-07,Caramel Furanone,Caramel note,6.28
+BATCH-1941,RM-ETH-03,Ethyl Butyrate,Fruity ester,10.48
+BATCH-1941,RM-MEN-05,Menthol,Mint cooling,23.85
+BATCH-1941,RM-MSG-06,MSG,Savory enhancer,5.16
+BATCH-1942,RM-ETH-03,Ethyl Butyrate,Fruity ester,9.42
+BATCH-1942,RM-MEN-05,Menthol,Mint cooling,6.23
+BATCH-1942,RM-MAP-04,Maple Lactone,Maple note,8.38
+BATCH-1942,RM-MSG-06,MSG,Savory enhancer,17.06
+BATCH-1942,RM-VAN-02,Vanillin,Vanilla aldehyde,7.98
+BATCH-1943,RM-VAN-02,Vanillin,Vanilla aldehyde,18.9
+BATCH-1943,RM-ANA-08,Anethole,Spice note,11.59
+BATCH-1943,RM-CAR-07,Caramel Furanone,Caramel note,9.7
+BATCH-1943,RM-MSG-06,MSG,Savory enhancer,23.84

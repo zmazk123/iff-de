@@ -1,0 +1,12 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1430,2025-10-09,Smoky Maple,Savory,Maple,Plant-B,SpiceRoute,25.78,77.67,0.55,5.18,87.36
+BATCH-1431,2025-10-09,Citrus Burst,Beverage,Citrus,Plant-B,SweetBakery,17.54,91.65,0.81,3.82,92.43
+BATCH-1432,2025-10-09,Umami Boost,Savory,Umami,Plant-A,SpiceRoute,48.52,37.12,0.39,4.07,89.17
+BATCH-1433,2025-10-09,Caramel Bliss,Bakery,Caramel,Pilot-Lab,SpiceRoute,45.39,33.64,0.87,6.81,90.17
+BATCH-1434,2025-10-09,Caramel Bliss,Bakery,Caramel,Plant-A,SweetBakery,44.76,62.89,1.74,5.0,86.35
+BATCH-1435,2025-10-09,Citrus Burst,Beverage,Citrus,Plant-A,EsterLabs,31.35,108.28,0.55,4.03,88.23
+BATCH-1436,2025-10-09,Vanilla Velvet,Dairy,Vanilla,Plant-B,NorthMaple,24.97,90.29,1.8,4.56,93.31
+BATCH-1437,2025-10-09,Tropical Twist,Beverage,Tropical,Pilot-Lab,SpiceRoute,45.65,116.87,1.6,4.47,96.86
+BATCH-1438,2025-10-09,Caramel Bliss,Bakery,Caramel,Plant-A,NorthMaple,17.14,82.55,1.52,5.55,85.84
+BATCH-1439,2025-10-09,Mint Chill,Confectionery,Mint,Plant-B,EsterLabs,46.52,114.51,0.62,3.96,94.7
+BATCH-1440,2025-10-09,Mint Chill,Confectionery,Mint,Plant-B,NorthMaple,24.48,56.94,1.2,4.57,85.15

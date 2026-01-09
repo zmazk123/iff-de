@@ -1,0 +1,13 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1750,2025-11-05,Berry Pop,Confectionery,Berry,Pilot-Lab,SavoryCo,21.08,60.82,0.96,5.06,93.73
+BATCH-1751,2025-11-05,Berry Pop,Confectionery,Berry,Plant-A,CoolMint,36.53,101.56,0.27,6.14,95.99
+BATCH-1752,2025-11-05,Citrus Burst,Beverage,Citrus,Plant-A,CoolMint,30.02,93.94,1.64,7.0,88.73
+BATCH-1753,2025-11-05,Mint Chill,Confectionery,Mint,Plant-B,NorthMaple,12.73,105.43,0.94,5.09,86.6
+BATCH-1754,2025-11-05,Mint Chill,Confectionery,Mint,Plant-A,SweetBakery,32.4,52.53,0.77,3.59,87.51
+BATCH-1755,2025-11-05,Tropical Twist,Beverage,Tropical,Pilot-Lab,SweetBakery,49.49,87.86,1.67,6.82,86.23
+BATCH-1756,2025-11-05,Mint Chill,Confectionery,Mint,Plant-A,EsterLabs,43.51,39.36,0.83,7.46,91.03
+BATCH-1757,2025-11-05,Caramel Bliss,Bakery,Caramel,Plant-B,NorthMaple,45.77,86.67,1.3,4.02,95.7
+BATCH-1758,2025-11-05,Smoky Maple,Savory,Maple,Plant-B,EsterLabs,44.31,105.55,0.57,3.81,95.74
+BATCH-1759,2025-11-05,Umami Boost,Savory,Umami,Pilot-Lab,CitraChem,48.63,108.24,0.7,3.37,89.34
+BATCH-1760,2025-11-05,Berry Pop,Confectionery,Berry,Plant-A,EsterLabs,19.9,64.39,0.13,4.31,94.68
+BATCH-1761,2025-11-05,Tropical Twist,Beverage,Tropical,Pilot-Lab,SweetBakery,32.98,103.45,1.4,5.4,95.54

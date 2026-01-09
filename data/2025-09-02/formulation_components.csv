@@ -1,0 +1,40 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-1009,RM-LIM-01,Limonene,Citrus terpene,21.93
+BATCH-1009,RM-MSG-06,MSG,Savory enhancer,4.51
+BATCH-1009,RM-VAN-02,Vanillin,Vanilla aldehyde,18.57
+BATCH-1009,RM-MEN-05,Menthol,Mint cooling,23.54
+BATCH-1010,RM-MSG-06,MSG,Savory enhancer,24.5
+BATCH-1010,RM-ETH-03,Ethyl Butyrate,Fruity ester,7.83
+BATCH-1010,RM-CAR-07,Caramel Furanone,Caramel note,8.8
+BATCH-1010,RM-ANA-08,Anethole,Spice note,13.25
+BATCH-1010,RM-MEN-05,Menthol,Mint cooling,19.59
+BATCH-1011,RM-ANA-08,Anethole,Spice note,16.59
+BATCH-1011,RM-MSG-06,MSG,Savory enhancer,6.55
+BATCH-1011,RM-LIM-01,Limonene,Citrus terpene,10.14
+BATCH-1012,RM-MSG-06,MSG,Savory enhancer,13.97
+BATCH-1012,RM-MEN-05,Menthol,Mint cooling,2.22
+BATCH-1012,RM-ETH-03,Ethyl Butyrate,Fruity ester,1.7
+BATCH-1012,RM-ANA-08,Anethole,Spice note,22.68
+BATCH-1012,RM-VAN-02,Vanillin,Vanilla aldehyde,2.21
+BATCH-1013,RM-MAP-04,Maple Lactone,Maple note,16.48
+BATCH-1013,RM-ETH-03,Ethyl Butyrate,Fruity ester,7.84
+BATCH-1013,RM-LIM-01,Limonene,Citrus terpene,11.43
+BATCH-1013,RM-VAN-02,Vanillin,Vanilla aldehyde,9.02
+BATCH-1014,RM-ANA-08,Anethole,Spice note,16.08
+BATCH-1014,RM-MSG-06,MSG,Savory enhancer,4.23
+BATCH-1014,RM-MEN-05,Menthol,Mint cooling,3.39
+BATCH-1014,RM-MAP-04,Maple Lactone,Maple note,2.27
+BATCH-1015,RM-ANA-08,Anethole,Spice note,7.96
+BATCH-1015,RM-MAP-04,Maple Lactone,Maple note,7.28
+BATCH-1015,RM-VAN-02,Vanillin,Vanilla aldehyde,15.82
+BATCH-1015,RM-CAR-07,Caramel Furanone,Caramel note,22.78
+BATCH-1015,RM-MSG-06,MSG,Savory enhancer,9.87
+BATCH-1016,RM-MAP-04,Maple Lactone,Maple note,2.49
+BATCH-1016,RM-LIM-01,Limonene,Citrus terpene,22.32
+BATCH-1016,RM-ETH-03,Ethyl Butyrate,Fruity ester,12.43
+BATCH-1016,RM-MEN-05,Menthol,Mint cooling,11.71
+BATCH-1016,RM-VAN-02,Vanillin,Vanilla aldehyde,9.86
+BATCH-1017,RM-CAR-07,Caramel Furanone,Caramel note,20.09
+BATCH-1017,RM-MSG-06,MSG,Savory enhancer,21.95
+BATCH-1017,RM-VAN-02,Vanillin,Vanilla aldehyde,21.44
+BATCH-1017,RM-LIM-01,Limonene,Citrus terpene,24.24

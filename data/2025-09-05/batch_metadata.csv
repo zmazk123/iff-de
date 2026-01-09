@@ -1,0 +1,12 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1045,2025-09-05,Citrus Burst,Beverage,Citrus,Pilot-Lab,EsterLabs,37.09,98.9,1.48,5.38,88.88
+BATCH-1046,2025-09-05,Mint Chill,Confectionery,Mint,Plant-B,CitraChem,41.1,45.97,1.41,7.25,93.46
+BATCH-1047,2025-09-05,Umami Boost,Savory,Umami,Plant-B,SweetBakery,45.79,72.34,1.8,6.38,90.91
+BATCH-1048,2025-09-05,Citrus Burst,Beverage,Citrus,Pilot-Lab,CoolMint,22.73,104.45,0.18,4.6,94.78
+BATCH-1049,2025-09-05,Citrus Burst,Beverage,Citrus,Plant-B,CitraChem,40.31,110.18,0.35,4.59,98.92
+BATCH-1050,2025-09-05,Citrus Burst,Beverage,Citrus,Plant-A,CoolMint,20.21,30.65,1.74,4.17,95.78
+BATCH-1051,2025-09-05,Vanilla Velvet,Dairy,Vanilla,Plant-A,CoolMint,36.71,58.66,1.65,3.92,91.82
+BATCH-1052,2025-09-05,Berry Pop,Confectionery,Berry,Plant-B,SweetBakery,15.27,32.25,1.59,5.66,89.17
+BATCH-1053,2025-09-05,Tropical Twist,Beverage,Tropical,Pilot-Lab,CitraChem,34.11,62.99,1.41,4.62,87.15
+BATCH-1054,2025-09-05,Tropical Twist,Beverage,Tropical,Plant-A,CoolMint,44.32,33.69,1.43,3.23,85.34
+BATCH-1055,2025-09-05,Tropical Twist,Beverage,Tropical,Plant-B,CoolMint,33.57,75.95,0.5,3.64,97.28

@@ -1,0 +1,40 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-1370,RM-LIM-01,Limonene,Citrus terpene,22.25
+BATCH-1370,RM-MEN-05,Menthol,Mint cooling,16.88
+BATCH-1370,RM-MSG-06,MSG,Savory enhancer,3.07
+BATCH-1370,RM-MAP-04,Maple Lactone,Maple note,7.53
+BATCH-1370,RM-ANA-08,Anethole,Spice note,16.62
+BATCH-1371,RM-MEN-05,Menthol,Mint cooling,8.41
+BATCH-1371,RM-VAN-02,Vanillin,Vanilla aldehyde,4.18
+BATCH-1371,RM-ANA-08,Anethole,Spice note,20.5
+BATCH-1371,RM-ETH-03,Ethyl Butyrate,Fruity ester,6.58
+BATCH-1372,RM-MAP-04,Maple Lactone,Maple note,18.35
+BATCH-1372,RM-LIM-01,Limonene,Citrus terpene,14.13
+BATCH-1372,RM-ANA-08,Anethole,Spice note,11.86
+BATCH-1372,RM-ETH-03,Ethyl Butyrate,Fruity ester,20.84
+BATCH-1373,RM-CAR-07,Caramel Furanone,Caramel note,9.33
+BATCH-1373,RM-ETH-03,Ethyl Butyrate,Fruity ester,8.05
+BATCH-1373,RM-MSG-06,MSG,Savory enhancer,3.57
+BATCH-1373,RM-MAP-04,Maple Lactone,Maple note,15.87
+BATCH-1374,RM-MEN-05,Menthol,Mint cooling,12.93
+BATCH-1374,RM-MSG-06,MSG,Savory enhancer,9.07
+BATCH-1374,RM-ETH-03,Ethyl Butyrate,Fruity ester,13.28
+BATCH-1374,RM-CAR-07,Caramel Furanone,Caramel note,20.94
+BATCH-1375,RM-LIM-01,Limonene,Citrus terpene,8.47
+BATCH-1375,RM-ETH-03,Ethyl Butyrate,Fruity ester,9.91
+BATCH-1375,RM-ANA-08,Anethole,Spice note,24.77
+BATCH-1375,RM-VAN-02,Vanillin,Vanilla aldehyde,9.45
+BATCH-1375,RM-MEN-05,Menthol,Mint cooling,21.74
+BATCH-1376,RM-LIM-01,Limonene,Citrus terpene,13.65
+BATCH-1376,RM-VAN-02,Vanillin,Vanilla aldehyde,22.54
+BATCH-1376,RM-MSG-06,MSG,Savory enhancer,12.56
+BATCH-1377,RM-MEN-05,Menthol,Mint cooling,13.05
+BATCH-1377,RM-ANA-08,Anethole,Spice note,16.8
+BATCH-1377,RM-ETH-03,Ethyl Butyrate,Fruity ester,2.48
+BATCH-1378,RM-LIM-01,Limonene,Citrus terpene,14.13
+BATCH-1378,RM-ETH-03,Ethyl Butyrate,Fruity ester,6.94
+BATCH-1378,RM-MAP-04,Maple Lactone,Maple note,23.26
+BATCH-1379,RM-MSG-06,MSG,Savory enhancer,6.43
+BATCH-1379,RM-ANA-08,Anethole,Spice note,9.0
+BATCH-1379,RM-VAN-02,Vanillin,Vanilla aldehyde,11.33
+BATCH-1379,RM-CAR-07,Caramel Furanone,Caramel note,2.06

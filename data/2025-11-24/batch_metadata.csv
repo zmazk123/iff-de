@@ -1,0 +1,11 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1980,2025-11-24,Smoky Maple,Savory,Maple,Plant-B,EsterLabs,33.68,37.73,1.21,6.06,86.63
+BATCH-1981,2025-11-24,Umami Boost,Savory,Umami,Plant-B,EsterLabs,34.69,36.87,1.02,3.91,96.29
+BATCH-1982,2025-11-24,Umami Boost,Savory,Umami,Pilot-Lab,SavoryCo,28.82,44.65,1.56,5.1,87.58
+BATCH-1983,2025-11-24,Umami Boost,Savory,Umami,Plant-B,VanillaWorks,13.14,93.61,0.32,4.24,97.41
+BATCH-1984,2025-11-24,Mint Chill,Confectionery,Mint,Plant-B,EsterLabs,18.88,117.58,1.24,5.78,96.22
+BATCH-1985,2025-11-24,Tropical Twist,Beverage,Tropical,Pilot-Lab,NorthMaple,44.47,46.0,0.89,7.36,98.68
+BATCH-1986,2025-11-24,Umami Boost,Savory,Umami,Plant-A,SweetBakery,39.77,50.65,1.31,4.83,91.2
+BATCH-1987,2025-11-24,Tropical Twist,Beverage,Tropical,Plant-A,CitraChem,46.28,64.16,0.67,3.99,87.07
+BATCH-1988,2025-11-24,Caramel Bliss,Bakery,Caramel,Pilot-Lab,CitraChem,47.28,110.79,0.63,5.51,98.3
+BATCH-1989,2025-11-24,Smoky Maple,Savory,Maple,Plant-A,VanillaWorks,36.03,69.6,1.89,3.63,85.45

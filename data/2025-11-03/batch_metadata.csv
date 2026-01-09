@@ -1,0 +1,14 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1726,2025-11-03,Vanilla Velvet,Dairy,Vanilla,Plant-A,VanillaWorks,46.0,65.08,0.17,5.43,97.84
+BATCH-1727,2025-11-03,Citrus Burst,Beverage,Citrus,Pilot-Lab,VanillaWorks,24.56,27.41,0.25,5.58,91.99
+BATCH-1728,2025-11-03,Caramel Bliss,Bakery,Caramel,Pilot-Lab,CitraChem,22.87,44.09,0.14,3.99,87.37
+BATCH-1729,2025-11-03,Umami Boost,Savory,Umami,Pilot-Lab,SweetBakery,43.65,107.16,1.63,5.56,88.49
+BATCH-1730,2025-11-03,Smoky Maple,Savory,Maple,Plant-B,CitraChem,45.68,67.32,0.17,3.47,97.77
+BATCH-1731,2025-11-03,Berry Pop,Confectionery,Berry,Plant-B,SavoryCo,22.43,24.34,0.91,7.34,94.32
+BATCH-1732,2025-11-03,Vanilla Velvet,Dairy,Vanilla,Plant-A,SpiceRoute,12.73,62.73,1.97,5.17,96.2
+BATCH-1733,2025-11-03,Vanilla Velvet,Dairy,Vanilla,Plant-B,VanillaWorks,31.74,93.0,1.69,6.97,92.4
+BATCH-1734,2025-11-03,Smoky Maple,Savory,Maple,Pilot-Lab,SavoryCo,32.73,55.87,0.76,3.13,97.26
+BATCH-1735,2025-11-03,Umami Boost,Savory,Umami,Plant-B,EsterLabs,30.34,67.63,1.8,7.35,92.64
+BATCH-1736,2025-11-03,Umami Boost,Savory,Umami,Plant-B,SavoryCo,41.0,116.97,1.77,6.54,85.69
+BATCH-1737,2025-11-03,Vanilla Velvet,Dairy,Vanilla,Plant-A,CitraChem,47.32,42.57,1.44,3.02,96.38
+BATCH-1738,2025-11-03,Smoky Maple,Savory,Maple,Plant-B,EsterLabs,16.38,110.97,1.47,4.01,91.39

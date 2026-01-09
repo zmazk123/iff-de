@@ -1,0 +1,11 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1068,2025-09-07,Smoky Maple,Savory,Maple,Plant-A,SpiceRoute,18.08,41.33,1.45,6.87,94.22
+BATCH-1069,2025-09-07,Vanilla Velvet,Dairy,Vanilla,Plant-B,NorthMaple,47.6,58.02,1.4,7.38,89.91
+BATCH-1070,2025-09-07,Umami Boost,Savory,Umami,Plant-B,CoolMint,16.3,69.76,0.19,3.28,90.09
+BATCH-1071,2025-09-07,Mint Chill,Confectionery,Mint,Plant-A,VanillaWorks,11.33,27.5,0.74,5.37,85.0
+BATCH-1072,2025-09-07,Citrus Burst,Beverage,Citrus,Plant-A,SavoryCo,32.66,111.0,0.66,4.3,91.28
+BATCH-1073,2025-09-07,Mint Chill,Confectionery,Mint,Plant-A,SweetBakery,17.02,40.12,1.94,4.53,85.31
+BATCH-1074,2025-09-07,Berry Pop,Confectionery,Berry,Plant-B,NorthMaple,43.46,28.34,1.37,4.03,90.39
+BATCH-1075,2025-09-07,Umami Boost,Savory,Umami,Pilot-Lab,SpiceRoute,41.8,27.68,1.46,7.08,96.52
+BATCH-1076,2025-09-07,Citrus Burst,Beverage,Citrus,Pilot-Lab,CoolMint,34.12,23.79,1.39,4.52,89.99
+BATCH-1077,2025-09-07,Citrus Burst,Beverage,Citrus,Plant-A,SweetBakery,43.51,77.67,1.4,6.32,90.19

@@ -1,0 +1,10 @@
+batch_id,date,flavor_name,category,key_note,facility,supplier,total_weight_kg,cost_per_kg,moisture_pct,ph,yield_pct
+BATCH-1717,2025-11-02,Umami Boost,Savory,Umami,Pilot-Lab,SavoryCo,14.73,33.17,1.75,3.52,90.38
+BATCH-1718,2025-11-02,Tropical Twist,Beverage,Tropical,Plant-B,CitraChem,32.22,65.51,1.28,3.35,98.86
+BATCH-1719,2025-11-02,Umami Boost,Savory,Umami,Pilot-Lab,VanillaWorks,13.82,86.39,0.43,4.56,87.96
+BATCH-1720,2025-11-02,Citrus Burst,Beverage,Citrus,Plant-B,VanillaWorks,40.44,105.43,1.81,3.91,90.51
+BATCH-1721,2025-11-02,Vanilla Velvet,Dairy,Vanilla,Pilot-Lab,EsterLabs,48.93,89.2,0.74,7.25,85.64
+BATCH-1722,2025-11-02,Smoky Maple,Savory,Maple,Plant-B,CitraChem,25.35,41.06,0.64,5.83,87.2
+BATCH-1723,2025-11-02,Umami Boost,Savory,Umami,Plant-B,SavoryCo,19.8,29.62,0.72,5.31,89.04
+BATCH-1724,2025-11-02,Umami Boost,Savory,Umami,Pilot-Lab,VanillaWorks,32.58,112.86,0.3,4.87,93.48
+BATCH-1725,2025-11-02,Umami Boost,Savory,Umami,Plant-A,SpiceRoute,41.88,35.16,0.5,4.73,88.4

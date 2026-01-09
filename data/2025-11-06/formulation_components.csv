@@ -1,0 +1,67 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-1762,RM-MAP-04,Maple Lactone,Maple note,9.88
+BATCH-1762,RM-LIM-01,Limonene,Citrus terpene,9.74
+BATCH-1762,RM-ANA-08,Anethole,Spice note,24.9
+BATCH-1762,RM-MEN-05,Menthol,Mint cooling,16.02
+BATCH-1763,RM-MEN-05,Menthol,Mint cooling,1.69
+BATCH-1763,RM-MAP-04,Maple Lactone,Maple note,24.3
+BATCH-1763,RM-CAR-07,Caramel Furanone,Caramel note,21.81
+BATCH-1763,RM-MSG-06,MSG,Savory enhancer,14.48
+BATCH-1764,RM-MAP-04,Maple Lactone,Maple note,8.84
+BATCH-1764,RM-VAN-02,Vanillin,Vanilla aldehyde,7.45
+BATCH-1764,RM-MSG-06,MSG,Savory enhancer,18.8
+BATCH-1764,RM-ETH-03,Ethyl Butyrate,Fruity ester,16.37
+BATCH-1764,RM-ANA-08,Anethole,Spice note,5.71
+BATCH-1765,RM-VAN-02,Vanillin,Vanilla aldehyde,11.27
+BATCH-1765,RM-ANA-08,Anethole,Spice note,4.41
+BATCH-1765,RM-MEN-05,Menthol,Mint cooling,3.8
+BATCH-1765,RM-ETH-03,Ethyl Butyrate,Fruity ester,17.8
+BATCH-1766,RM-VAN-02,Vanillin,Vanilla aldehyde,9.49
+BATCH-1766,RM-ETH-03,Ethyl Butyrate,Fruity ester,12.69
+BATCH-1766,RM-LIM-01,Limonene,Citrus terpene,22.48
+BATCH-1766,RM-MAP-04,Maple Lactone,Maple note,19.5
+BATCH-1767,RM-MSG-06,MSG,Savory enhancer,15.94
+BATCH-1767,RM-ETH-03,Ethyl Butyrate,Fruity ester,10.47
+BATCH-1767,RM-MAP-04,Maple Lactone,Maple note,23.48
+BATCH-1767,RM-ANA-08,Anethole,Spice note,21.27
+BATCH-1767,RM-VAN-02,Vanillin,Vanilla aldehyde,6.12
+BATCH-1768,RM-CAR-07,Caramel Furanone,Caramel note,11.78
+BATCH-1768,RM-LIM-01,Limonene,Citrus terpene,5.32
+BATCH-1768,RM-VAN-02,Vanillin,Vanilla aldehyde,22.29
+BATCH-1769,RM-ANA-08,Anethole,Spice note,23.27
+BATCH-1769,RM-CAR-07,Caramel Furanone,Caramel note,13.67
+BATCH-1769,RM-LIM-01,Limonene,Citrus terpene,4.22
+BATCH-1769,RM-ETH-03,Ethyl Butyrate,Fruity ester,5.84
+BATCH-1769,RM-MEN-05,Menthol,Mint cooling,6.95
+BATCH-1770,RM-ETH-03,Ethyl Butyrate,Fruity ester,3.1
+BATCH-1770,RM-CAR-07,Caramel Furanone,Caramel note,13.34
+BATCH-1770,RM-VAN-02,Vanillin,Vanilla aldehyde,17.41
+BATCH-1770,RM-MSG-06,MSG,Savory enhancer,15.64
+BATCH-1771,RM-MAP-04,Maple Lactone,Maple note,19.49
+BATCH-1771,RM-CAR-07,Caramel Furanone,Caramel note,22.45
+BATCH-1771,RM-LIM-01,Limonene,Citrus terpene,4.42
+BATCH-1771,RM-VAN-02,Vanillin,Vanilla aldehyde,2.44
+BATCH-1771,RM-MSG-06,MSG,Savory enhancer,22.35
+BATCH-1772,RM-MSG-06,MSG,Savory enhancer,20.48
+BATCH-1772,RM-VAN-02,Vanillin,Vanilla aldehyde,2.64
+BATCH-1772,RM-MEN-05,Menthol,Mint cooling,3.3
+BATCH-1772,RM-ANA-08,Anethole,Spice note,10.64
+BATCH-1772,RM-LIM-01,Limonene,Citrus terpene,16.16
+BATCH-1773,RM-LIM-01,Limonene,Citrus terpene,13.89
+BATCH-1773,RM-ETH-03,Ethyl Butyrate,Fruity ester,23.55
+BATCH-1773,RM-MSG-06,MSG,Savory enhancer,1.32
+BATCH-1773,RM-MEN-05,Menthol,Mint cooling,15.27
+BATCH-1774,RM-MAP-04,Maple Lactone,Maple note,15.8
+BATCH-1774,RM-VAN-02,Vanillin,Vanilla aldehyde,20.75
+BATCH-1774,RM-ETH-03,Ethyl Butyrate,Fruity ester,16.38
+BATCH-1774,RM-MEN-05,Menthol,Mint cooling,4.66
+BATCH-1774,RM-MSG-06,MSG,Savory enhancer,2.04
+BATCH-1775,RM-MEN-05,Menthol,Mint cooling,17.06
+BATCH-1775,RM-CAR-07,Caramel Furanone,Caramel note,18.32
+BATCH-1775,RM-VAN-02,Vanillin,Vanilla aldehyde,1.48
+BATCH-1775,RM-MAP-04,Maple Lactone,Maple note,1.5
+BATCH-1775,RM-ETH-03,Ethyl Butyrate,Fruity ester,14.31
+BATCH-1776,RM-MSG-06,MSG,Savory enhancer,18.6
+BATCH-1776,RM-LIM-01,Limonene,Citrus terpene,19.27
+BATCH-1776,RM-CAR-07,Caramel Furanone,Caramel note,7.32
+BATCH-1776,RM-MEN-05,Menthol,Mint cooling,10.89

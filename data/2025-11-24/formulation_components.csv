@@ -1,0 +1,42 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-1980,RM-VAN-02,Vanillin,Vanilla aldehyde,20.56
+BATCH-1980,RM-ETH-03,Ethyl Butyrate,Fruity ester,8.59
+BATCH-1980,RM-ANA-08,Anethole,Spice note,13.04
+BATCH-1980,RM-LIM-01,Limonene,Citrus terpene,4.56
+BATCH-1981,RM-VAN-02,Vanillin,Vanilla aldehyde,14.27
+BATCH-1981,RM-MSG-06,MSG,Savory enhancer,2.29
+BATCH-1981,RM-CAR-07,Caramel Furanone,Caramel note,14.9
+BATCH-1981,RM-ETH-03,Ethyl Butyrate,Fruity ester,23.35
+BATCH-1982,RM-LIM-01,Limonene,Citrus terpene,3.61
+BATCH-1982,RM-ANA-08,Anethole,Spice note,1.0
+BATCH-1982,RM-MSG-06,MSG,Savory enhancer,12.75
+BATCH-1982,RM-MAP-04,Maple Lactone,Maple note,16.49
+BATCH-1982,RM-CAR-07,Caramel Furanone,Caramel note,19.69
+BATCH-1983,RM-MEN-05,Menthol,Mint cooling,11.63
+BATCH-1983,RM-CAR-07,Caramel Furanone,Caramel note,9.02
+BATCH-1983,RM-ETH-03,Ethyl Butyrate,Fruity ester,20.29
+BATCH-1983,RM-LIM-01,Limonene,Citrus terpene,16.34
+BATCH-1983,RM-ANA-08,Anethole,Spice note,20.49
+BATCH-1984,RM-LIM-01,Limonene,Citrus terpene,7.27
+BATCH-1984,RM-ETH-03,Ethyl Butyrate,Fruity ester,3.48
+BATCH-1984,RM-ANA-08,Anethole,Spice note,19.15
+BATCH-1984,RM-CAR-07,Caramel Furanone,Caramel note,6.08
+BATCH-1985,RM-ANA-08,Anethole,Spice note,2.3
+BATCH-1985,RM-LIM-01,Limonene,Citrus terpene,24.56
+BATCH-1985,RM-VAN-02,Vanillin,Vanilla aldehyde,15.69
+BATCH-1985,RM-MAP-04,Maple Lactone,Maple note,19.28
+BATCH-1986,RM-MAP-04,Maple Lactone,Maple note,21.07
+BATCH-1986,RM-ANA-08,Anethole,Spice note,22.38
+BATCH-1986,RM-CAR-07,Caramel Furanone,Caramel note,18.23
+BATCH-1987,RM-MSG-06,MSG,Savory enhancer,17.72
+BATCH-1987,RM-MAP-04,Maple Lactone,Maple note,15.9
+BATCH-1987,RM-ANA-08,Anethole,Spice note,5.52
+BATCH-1988,RM-MAP-04,Maple Lactone,Maple note,11.58
+BATCH-1988,RM-ETH-03,Ethyl Butyrate,Fruity ester,24.8
+BATCH-1988,RM-VAN-02,Vanillin,Vanilla aldehyde,2.59
+BATCH-1988,RM-MSG-06,MSG,Savory enhancer,8.22
+BATCH-1989,RM-MSG-06,MSG,Savory enhancer,10.02
+BATCH-1989,RM-ETH-03,Ethyl Butyrate,Fruity ester,3.73
+BATCH-1989,RM-VAN-02,Vanillin,Vanilla aldehyde,17.78
+BATCH-1989,RM-MAP-04,Maple Lactone,Maple note,16.71
+BATCH-1989,RM-ANA-08,Anethole,Spice note,5.09

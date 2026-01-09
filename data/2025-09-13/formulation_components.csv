@@ -1,0 +1,41 @@
+batch_id,rm_code,rm_name,rm_desc,component_pct
+BATCH-1133,RM-ANA-08,Anethole,Spice note,9.64
+BATCH-1133,RM-CAR-07,Caramel Furanone,Caramel note,4.91
+BATCH-1133,RM-LIM-01,Limonene,Citrus terpene,3.81
+BATCH-1133,RM-MAP-04,Maple Lactone,Maple note,6.33
+BATCH-1134,RM-LIM-01,Limonene,Citrus terpene,3.66
+BATCH-1134,RM-MSG-06,MSG,Savory enhancer,23.95
+BATCH-1134,RM-VAN-02,Vanillin,Vanilla aldehyde,1.18
+BATCH-1134,RM-CAR-07,Caramel Furanone,Caramel note,23.3
+BATCH-1135,RM-MAP-04,Maple Lactone,Maple note,19.06
+BATCH-1135,RM-VAN-02,Vanillin,Vanilla aldehyde,12.89
+BATCH-1135,RM-ETH-03,Ethyl Butyrate,Fruity ester,4.05
+BATCH-1135,RM-MSG-06,MSG,Savory enhancer,14.2
+BATCH-1136,RM-MSG-06,MSG,Savory enhancer,17.38
+BATCH-1136,RM-VAN-02,Vanillin,Vanilla aldehyde,2.4
+BATCH-1136,RM-MAP-04,Maple Lactone,Maple note,17.07
+BATCH-1136,RM-ANA-08,Anethole,Spice note,2.72
+BATCH-1137,RM-MEN-05,Menthol,Mint cooling,23.54
+BATCH-1137,RM-CAR-07,Caramel Furanone,Caramel note,24.09
+BATCH-1137,RM-VAN-02,Vanillin,Vanilla aldehyde,17.18
+BATCH-1137,RM-LIM-01,Limonene,Citrus terpene,22.65
+BATCH-1138,RM-ETH-03,Ethyl Butyrate,Fruity ester,7.4
+BATCH-1138,RM-CAR-07,Caramel Furanone,Caramel note,7.3
+BATCH-1138,RM-VAN-02,Vanillin,Vanilla aldehyde,24.64
+BATCH-1139,RM-MAP-04,Maple Lactone,Maple note,3.46
+BATCH-1139,RM-VAN-02,Vanillin,Vanilla aldehyde,4.22
+BATCH-1139,RM-ANA-08,Anethole,Spice note,14.76
+BATCH-1139,RM-CAR-07,Caramel Furanone,Caramel note,23.06
+BATCH-1140,RM-MSG-06,MSG,Savory enhancer,1.89
+BATCH-1140,RM-CAR-07,Caramel Furanone,Caramel note,21.33
+BATCH-1140,RM-MAP-04,Maple Lactone,Maple note,5.9
+BATCH-1140,RM-MEN-05,Menthol,Mint cooling,4.86
+BATCH-1140,RM-ANA-08,Anethole,Spice note,1.52
+BATCH-1141,RM-VAN-02,Vanillin,Vanilla aldehyde,9.53
+BATCH-1141,RM-MEN-05,Menthol,Mint cooling,17.53
+BATCH-1141,RM-CAR-07,Caramel Furanone,Caramel note,22.41
+BATCH-1141,RM-ANA-08,Anethole,Spice note,9.26
+BATCH-1141,RM-MAP-04,Maple Lactone,Maple note,7.37
+BATCH-1142,RM-MAP-04,Maple Lactone,Maple note,21.39
+BATCH-1142,RM-VAN-02,Vanillin,Vanilla aldehyde,21.78
+BATCH-1142,RM-ETH-03,Ethyl Butyrate,Fruity ester,12.82

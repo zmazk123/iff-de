@@ -1,0 +1,113 @@
+date,rm_code,rm_name,market_price_usd_per_kg,supplier
+2025-10-23,RM-LIM-01,Limonene,12.45,CoolMint
+2025-10-23,RM-VAN-02,Vanillin,47.59,CoolMint
+2025-10-23,RM-ETH-03,Ethyl Butyrate,11.74,SpiceRoute
+2025-10-23,RM-MAP-04,Maple Lactone,21.29,CoolMint
+2025-10-23,RM-MEN-05,Menthol,33.75,CitraChem
+2025-10-23,RM-MSG-06,MSG,37.02,SavoryCo
+2025-10-23,RM-CAR-07,Caramel Furanone,39.54,SpiceRoute
+2025-10-23,RM-ANA-08,Anethole,51.06,CoolMint
+2025-10-23,RM-LIM-01,Limonene,34.65,CitraChem
+2025-10-23,RM-VAN-02,Vanillin,10.19,SavoryCo
+2025-10-23,RM-ETH-03,Ethyl Butyrate,40.51,CitraChem
+2025-10-23,RM-MAP-04,Maple Lactone,23.54,CoolMint
+2025-10-23,RM-MEN-05,Menthol,76.59,SavoryCo
+2025-10-23,RM-MSG-06,MSG,10.44,SavoryCo
+2025-10-23,RM-CAR-07,Caramel Furanone,30.5,SweetBakery
+2025-10-23,RM-ANA-08,Anethole,31.99,SavoryCo
+2025-10-23,RM-LIM-01,Limonene,71.38,NorthMaple
+2025-10-23,RM-VAN-02,Vanillin,57.09,SavoryCo
+2025-10-23,RM-ETH-03,Ethyl Butyrate,31.97,SavoryCo
+2025-10-23,RM-MAP-04,Maple Lactone,16.01,SavoryCo
+2025-10-23,RM-MEN-05,Menthol,44.33,EsterLabs
+2025-10-23,RM-MSG-06,MSG,31.88,SweetBakery
+2025-10-23,RM-CAR-07,Caramel Furanone,41.0,SweetBakery
+2025-10-23,RM-ANA-08,Anethole,41.16,EsterLabs
+2025-10-23,RM-LIM-01,Limonene,52.6,SpiceRoute
+2025-10-23,RM-VAN-02,Vanillin,75.51,VanillaWorks
+2025-10-23,RM-ETH-03,Ethyl Butyrate,10.0,SavoryCo
+2025-10-23,RM-MAP-04,Maple Lactone,6.43,CoolMint
+2025-10-23,RM-MEN-05,Menthol,18.9,SweetBakery
+2025-10-23,RM-MSG-06,MSG,39.23,SweetBakery
+2025-10-23,RM-CAR-07,Caramel Furanone,32.51,SavoryCo
+2025-10-23,RM-ANA-08,Anethole,60.31,VanillaWorks
+2025-10-23,RM-LIM-01,Limonene,15.8,SpiceRoute
+2025-10-23,RM-VAN-02,Vanillin,46.13,EsterLabs
+2025-10-23,RM-ETH-03,Ethyl Butyrate,72.75,VanillaWorks
+2025-10-23,RM-MAP-04,Maple Lactone,12.64,EsterLabs
+2025-10-23,RM-MEN-05,Menthol,68.88,SpiceRoute
+2025-10-23,RM-MSG-06,MSG,62.66,SavoryCo
+2025-10-23,RM-CAR-07,Caramel Furanone,59.9,SweetBakery
+2025-10-23,RM-ANA-08,Anethole,33.65,NorthMaple
+2025-10-23,RM-LIM-01,Limonene,43.77,SweetBakery
+2025-10-23,RM-VAN-02,Vanillin,5.98,CoolMint
+2025-10-23,RM-ETH-03,Ethyl Butyrate,38.34,CoolMint
+2025-10-23,RM-MAP-04,Maple Lactone,60.58,EsterLabs
+2025-10-23,RM-MEN-05,Menthol,70.67,EsterLabs
+2025-10-23,RM-MSG-06,MSG,20.73,SweetBakery
+2025-10-23,RM-CAR-07,Caramel Furanone,29.68,SpiceRoute
+2025-10-23,RM-ANA-08,Anethole,27.7,SpiceRoute
+2025-10-23,RM-LIM-01,Limonene,13.83,NorthMaple
+2025-10-23,RM-VAN-02,Vanillin,67.82,SpiceRoute
+2025-10-23,RM-ETH-03,Ethyl Butyrate,17.12,EsterLabs
+2025-10-23,RM-MAP-04,Maple Lactone,11.88,NorthMaple
+2025-10-23,RM-MEN-05,Menthol,47.33,VanillaWorks
+2025-10-23,RM-MSG-06,MSG,37.6,NorthMaple
+2025-10-23,RM-CAR-07,Caramel Furanone,58.22,EsterLabs
+2025-10-23,RM-ANA-08,Anethole,16.57,SavoryCo
+2025-10-23,RM-LIM-01,Limonene,77.43,EsterLabs
+2025-10-23,RM-VAN-02,Vanillin,45.25,CoolMint
+2025-10-23,RM-ETH-03,Ethyl Butyrate,6.4,EsterLabs
+2025-10-23,RM-MAP-04,Maple Lactone,70.48,VanillaWorks
+2025-10-23,RM-MEN-05,Menthol,78.11,SavoryCo
+2025-10-23,RM-MSG-06,MSG,56.25,SpiceRoute
+2025-10-23,RM-CAR-07,Caramel Furanone,8.83,SpiceRoute
+2025-10-23,RM-ANA-08,Anethole,53.74,EsterLabs
+2025-10-23,RM-LIM-01,Limonene,50.73,EsterLabs
+2025-10-23,RM-VAN-02,Vanillin,55.68,SavoryCo
+2025-10-23,RM-ETH-03,Ethyl Butyrate,51.07,SpiceRoute
+2025-10-23,RM-MAP-04,Maple Lactone,45.03,SpiceRoute
+2025-10-23,RM-MEN-05,Menthol,46.5,NorthMaple
+2025-10-23,RM-MSG-06,MSG,18.39,SavoryCo
+2025-10-23,RM-CAR-07,Caramel Furanone,75.36,NorthMaple
+2025-10-23,RM-ANA-08,Anethole,42.79,EsterLabs
+2025-10-23,RM-LIM-01,Limonene,69.57,SavoryCo
+2025-10-23,RM-VAN-02,Vanillin,60.72,VanillaWorks
+2025-10-23,RM-ETH-03,Ethyl Butyrate,73.66,NorthMaple
+2025-10-23,RM-MAP-04,Maple Lactone,61.14,CoolMint
+2025-10-23,RM-MEN-05,Menthol,23.75,VanillaWorks
+2025-10-23,RM-MSG-06,MSG,31.3,EsterLabs
+2025-10-23,RM-CAR-07,Caramel Furanone,15.91,CitraChem
+2025-10-23,RM-ANA-08,Anethole,77.9,VanillaWorks
+2025-10-23,RM-LIM-01,Limonene,53.53,CitraChem
+2025-10-23,RM-VAN-02,Vanillin,10.29,VanillaWorks
+2025-10-23,RM-ETH-03,Ethyl Butyrate,37.81,SweetBakery
+2025-10-23,RM-MAP-04,Maple Lactone,71.38,SweetBakery
+2025-10-23,RM-MEN-05,Menthol,24.66,SweetBakery
+2025-10-23,RM-MSG-06,MSG,64.14,EsterLabs
+2025-10-23,RM-CAR-07,Caramel Furanone,51.37,NorthMaple
+2025-10-23,RM-ANA-08,Anethole,74.68,EsterLabs
+2025-10-23,RM-LIM-01,Limonene,32.11,SavoryCo
+2025-10-23,RM-VAN-02,Vanillin,60.68,CitraChem
+2025-10-23,RM-ETH-03,Ethyl Butyrate,12.15,VanillaWorks
+2025-10-23,RM-MAP-04,Maple Lactone,56.51,VanillaWorks
+2025-10-23,RM-MEN-05,Menthol,40.56,SweetBakery
+2025-10-23,RM-MSG-06,MSG,76.74,SpiceRoute
+2025-10-23,RM-CAR-07,Caramel Furanone,46.06,EsterLabs
+2025-10-23,RM-ANA-08,Anethole,9.27,SweetBakery
+2025-10-23,RM-LIM-01,Limonene,26.76,CoolMint
+2025-10-23,RM-VAN-02,Vanillin,36.13,EsterLabs
+2025-10-23,RM-ETH-03,Ethyl Butyrate,8.16,NorthMaple
+2025-10-23,RM-MAP-04,Maple Lactone,73.65,EsterLabs
+2025-10-23,RM-MEN-05,Menthol,65.34,CoolMint
+2025-10-23,RM-MSG-06,MSG,62.24,SpiceRoute
+2025-10-23,RM-CAR-07,Caramel Furanone,52.28,NorthMaple
+2025-10-23,RM-ANA-08,Anethole,10.09,CoolMint
+2025-10-23,RM-LIM-01,Limonene,69.36,VanillaWorks
+2025-10-23,RM-VAN-02,Vanillin,40.5,SpiceRoute
+2025-10-23,RM-ETH-03,Ethyl Butyrate,12.35,SweetBakery
+2025-10-23,RM-MAP-04,Maple Lactone,7.07,CoolMint
+2025-10-23,RM-MEN-05,Menthol,45.94,SweetBakery
+2025-10-23,RM-MSG-06,MSG,13.99,VanillaWorks
+2025-10-23,RM-CAR-07,Caramel Furanone,8.19,SavoryCo
+2025-10-23,RM-ANA-08,Anethole,17.83,SweetBakery
